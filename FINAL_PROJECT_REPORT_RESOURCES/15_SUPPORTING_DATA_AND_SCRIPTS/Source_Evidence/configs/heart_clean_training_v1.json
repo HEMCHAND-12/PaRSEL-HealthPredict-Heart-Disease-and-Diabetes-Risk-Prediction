@@ -1,0 +1,60 @@
+{
+  "id": "heart_clean_training_v1",
+  "raw_reference_run_key": "TUNED:heart:21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c:1c46c56cc4ce89aae5e23c9c975fbb5c9945bed90f6060e3bf9d5b46472117fb:search_v1",
+  "candidate": {
+    "id": "canonical_true_rfe",
+    "model": "PaRSEL",
+    "reducer": "RFE",
+    "base_overrides": {
+      "PAC": {
+        "C": 1.6063676259174505e-05,
+        "max_iter": 2000,
+        "random_state": 30
+      },
+      "Ridge": {
+        "alpha": 7.3,
+        "solver": "saga",
+        "random_state": 42
+      },
+      "SGD": {
+        "alpha": 0.000745,
+        "loss": "perceptron",
+        "penalty": "l2",
+        "max_iter": 3000,
+        "random_state": 42
+      },
+      "XGBoost": {
+        "learning_rate": 0.05820509320520235,
+        "n_estimators": 57,
+        "max_depth": 7,
+        "subsample": 0.5343885211152184,
+        "colsample_bytree": 0.730893825622149,
+        "random_state": 42,
+        "n_jobs": 4,
+        "tree_method": "hist",
+        "eval_metric": "logloss"
+      }
+    },
+    "meta": "LogitBoost_true",
+    "meta_parameters": {
+      "n_estimators": 50,
+      "learning_rate": 1.0,
+      "max_depth": 1,
+      "random_state": 42
+    }
+  },
+  "model_config": {
+    "seed": 42,
+    "outer_split_folds": 5,
+    "stack_oof_folds": 5,
+    "sampler": "ProWRAS_reimplementation",
+    "sampling_policy": "exact_balance",
+    "reducer": "LDA",
+    "threshold": 0.5
+  },
+  "selection": "Existing frozen training-CV winner, without test-score selection or retuning",
+  "rules_sha256": "bafc8c1d87cd18f4b9d12e6c28d88239513f61b1df2273eb1649efaacbd091d1",
+  "evaluation": "Training-only cleaning_rules_v1; same complete raw group-safe holdout and fixed threshold; score once",
+  "timeout_seconds": 1800,
+  "memory_limit_mb": 2048
+}

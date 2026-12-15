@@ -1,0 +1,15 @@
+{
+  "original_files_checked": 1294,
+  "original_files_changed": [],
+  "relative_links_checked": 450,
+  "missing_links": [],
+  "png_images_checked": 44,
+  "dpi_passed": true,
+  "visual_review": "All 44 figures/screenshots inspected through four contact sheets; readable without cropped labels",
+  "metric_consistency": "PASS",
+  "dataset_class_totals": "PASS",
+  "existing_app_tests": "12 passed",
+  "synthetic_checks": "PASS",
+  "no_training_or_tuning": "No fit/fit_resample or training entry point called; inference only",
+  "scope_limitations": "Current heart has configuration metrics only; exact evaluated per-record scores are unavailable."
+}

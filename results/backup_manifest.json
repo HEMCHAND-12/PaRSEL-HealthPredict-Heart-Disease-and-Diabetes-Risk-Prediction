@@ -1,0 +1,15 @@
+{
+  "path": "/home/hemchand/Desktop/PaRSEL_project_backup.zip",
+  "sha256": "6baf6a78cfcdfa35eb7dff8902c887de357e0fee41b1e953a65b5d99c8abd7f6",
+  "files": 4240,
+  "bytes": 451096719,
+  "commit": "87597990e27f2ea6a84550b9ac16166ed119119f",
+  "verified_crc": true,
+  "scope": "Project, Git history, datasets, saved models, ledgers, historical prediction evidence, source code and configuration data. Excludes environments, disposable training/runtime caches, redundant ZIP archives, symlinks and transient lock files.",
+  "skipped_files": [
+    "logs/master.lock",
+    "logs/queue.lock"
+  ],
+  "single_snapshot": true,
+  "created_at": "2026-12-10T16:55:36+05:30"
+}

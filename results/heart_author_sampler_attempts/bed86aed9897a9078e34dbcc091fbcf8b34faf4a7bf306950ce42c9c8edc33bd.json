@@ -1,0 +1,9 @@
+{
+  "run_key": "HEART_AUTHOR_SAMPLER_CV:heart_author_sampler_cv_v1:68ce7ed6303ad6085c32532d6e15f741f3b7e15054b770f3846a64a43e334fb0:loras_author_source:fold2",
+  "search_key": "HEART_AUTHOR_SAMPLER_CV:heart_author_sampler_cv_v1:68ce7ed6303ad6085c32532d6e15f741f3b7e15054b770f3846a64a43e334fb0",
+  "candidate": "loras_author_source",
+  "fold": 2,
+  "config_sha256": "68ce7ed6303ad6085c32532d6e15f741f3b7e15054b770f3846a64a43e334fb0",
+  "timeout_seconds": 1800,
+  "timestamp": "2026-12-10T16:53:01+05:30"
+}

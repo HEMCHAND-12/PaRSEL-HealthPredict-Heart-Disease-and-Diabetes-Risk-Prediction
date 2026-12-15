@@ -1,0 +1,38 @@
+[
+  {
+    "filename": "Application_Home_Page.png",
+    "description": "Actual default heart interface with synthetic default values.",
+    "source": "Actual local Streamlit app; synthetic inputs",
+    "captured_at": "2026-12-11T11:57:53+0530"
+  },
+  {
+    "filename": "Prediction_Output_01.png",
+    "description": "Current heart model prediction for synthetic default values; fixed 0.50 threshold.",
+    "source": "Actual local Streamlit app; synthetic inputs",
+    "captured_at": "2026-12-11T11:57:54+0530"
+  },
+  {
+    "filename": "Prediction_Output_02.png",
+    "description": "Synthetic heart input with pressure 160/95; no label or correctness claim.",
+    "source": "Actual local Streamlit app; synthetic inputs",
+    "captured_at": "2026-12-11T11:57:56+0530"
+  },
+  {
+    "filename": "Sample_Test_Cases.png",
+    "description": "Actual validation blocking for synthetic invalid diastolic pressure.",
+    "source": "Actual local Streamlit app; synthetic inputs",
+    "captured_at": "2026-12-11T11:57:58+0530"
+  },
+  {
+    "filename": "Input_Interface.png",
+    "description": "Actual diabetes interface before estimation; synthetic defaults.",
+    "source": "Actual local Streamlit app; synthetic inputs",
+    "captured_at": "2026-12-11T11:57:59+0530"
+  },
+  {
+    "filename": "Prediction_Output_03.png",
+    "description": "Deployed diabetes model with synthetic defaults and frozen max-F1 threshold.",
+    "source": "Actual local Streamlit app; synthetic inputs",
+    "captured_at": "2026-12-11T11:58:00+0530"
+  }
+]

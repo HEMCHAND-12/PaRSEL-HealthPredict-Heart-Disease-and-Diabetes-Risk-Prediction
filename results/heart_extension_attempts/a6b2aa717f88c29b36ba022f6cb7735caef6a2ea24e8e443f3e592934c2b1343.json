@@ -1,0 +1,17 @@
+{
+  "run_key": "HEART_EXTENSION:heart_native_search_v2:2d3601ff15e2b0e39a61542a0a08b14504d8d3cf06b9176d2f884694c30178ba:cardio_training:training_cv:outer2:native_cat_conservative:fold1",
+  "search_key": "HEART_EXTENSION:heart_native_search_v2:2d3601ff15e2b0e39a61542a0a08b14504d8d3cf06b9176d2f884694c30178ba",
+  "track": "cardio_training",
+  "phase": "training_cv",
+  "scope": "outer2",
+  "candidate": "native_cat_conservative",
+  "fold": 1,
+  "status": "started",
+  "error": "",
+  "config_sha256": "2d3601ff15e2b0e39a61542a0a08b14504d8d3cf06b9176d2f884694c30178ba",
+  "code_sha256": "cf13a626f75491f8a8140a66e0adac065aad38ad8f5c5c0e4bd17fcd7d8b2a02",
+  "selection_metric": "accuracy",
+  "threshold": 0.5,
+  "timeout_seconds": 600,
+  "timestamp": "2026-12-10T15:43:19+05:30"
+}

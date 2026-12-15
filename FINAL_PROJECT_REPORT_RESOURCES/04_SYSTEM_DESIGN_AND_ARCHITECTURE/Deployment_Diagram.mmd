@@ -1,0 +1,10 @@
+flowchart TD
+  b["Web browser on user workstation"]
+  s["Local Streamlit server process"]
+  p["Python virtual environment"]
+  m["Local saved models and cards"]
+  c["Local Python modules"]
+  b --> s
+  s --> p
+  p --> m
+  p --> c

@@ -1,0 +1,29 @@
+{
+  "search_key": "HEART_EXTENSION:heart_native_search_v2:2d3601ff15e2b0e39a61542a0a08b14504d8d3cf06b9176d2f884694c30178ba",
+  "track": "uci_heart",
+  "candidate": {
+    "id": "native_cat_deep",
+    "model": "CatBoost_native",
+    "parameters": {
+      "iterations": 1200,
+      "depth": 6,
+      "learning_rate": 0.03,
+      "l2_leaf_reg": 10.0
+    },
+    "track_parameters": {
+      "uci_heart": {
+        "iterations": 400,
+        "boosting_type": "Ordered"
+      }
+    }
+  },
+  "selection_cv_mean": 0.8052805280528053,
+  "cv_run_keys": [
+    "HEART_EXTENSION:heart_native_search_v2:2d3601ff15e2b0e39a61542a0a08b14504d8d3cf06b9176d2f884694c30178ba:uci_heart:training_cv:full_development:native_cat_deep:fold0",
+    "HEART_EXTENSION:heart_native_search_v2:2d3601ff15e2b0e39a61542a0a08b14504d8d3cf06b9176d2f884694c30178ba:uci_heart:training_cv:full_development:native_cat_deep:fold1",
+    "HEART_EXTENSION:heart_native_search_v2:2d3601ff15e2b0e39a61542a0a08b14504d8d3cf06b9176d2f884694c30178ba:uci_heart:training_cv:full_development:native_cat_deep:fold2"
+  ],
+  "external_results_consulted": false,
+  "selection_metric": "training CV accuracy",
+  "threshold": 0.5
+}

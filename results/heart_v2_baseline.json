@@ -1,0 +1,7 @@
+{
+  "path": "results/heart_extension.csv",
+  "bytes": 161660,
+  "sha256": "c6cadccfd612edbebf8509c35a25e863914d4f229c9c1804aab65814d47e14b6",
+  "rows": 201,
+  "purpose": "Preserve exact prior ledger prefix; new version appends only"
+}

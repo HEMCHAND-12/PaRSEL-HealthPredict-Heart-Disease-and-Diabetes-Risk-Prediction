@@ -1,0 +1,12 @@
+flowchart TD
+  i["Raw clinical and lifestyle inputs"]
+  e["Visible-label encoding"]
+  p["Saved preprocessing and reduction"]
+  b["Four fitted base learners"]
+  m["Fitted meta learner"]
+  o["Frozen threshold decision"]
+  i --> e
+  e --> p
+  p --> b
+  b --> m
+  m --> o

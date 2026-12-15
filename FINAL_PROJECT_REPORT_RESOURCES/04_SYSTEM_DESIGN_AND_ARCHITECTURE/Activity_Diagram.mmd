@@ -1,0 +1,12 @@
+flowchart TD
+  s["Select heart model and inputs"]
+  v["Compute plausibility warnings"]
+  b["Invalid: block estimate and explain"]
+  p["Valid: predict_proba"]
+  t["Apply selected saved threshold"]
+  o["Display educational estimate"]
+  s --> v
+  v --> b
+  v --> p
+  p --> t
+  t --> o

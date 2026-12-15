@@ -1,0 +1,74 @@
+{
+  "all_runs": {
+    "bytes": 66048,
+    "sha256": "9e20bec9334f1d01e87440f89197cf381e8b2eea15e136b4bdcec24a5b036b0f",
+    "rows": 142,
+    "statuses": {
+      "ok": 93,
+      "failed": 49
+    },
+    "duplicate_keys": 6
+  },
+  "extension_results": {
+    "bytes": 82234,
+    "sha256": "b64c98881c106254fe4389a54abee52ec369a8fde9142d8dc023d8fbacb491ea",
+    "rows": 252,
+    "statuses": {
+      "planned": 1,
+      "ok": 251
+    },
+    "duplicate_keys": 0
+  },
+  "heart_experiments": {
+    "bytes": 44793,
+    "sha256": "5e6c101228105648d8cc046b9c188ba933a26b8fac0bb2ee700b6efe090c5be0",
+    "rows": 121,
+    "statuses": {
+      "unavailable": 18,
+      "ok": 86,
+      "superseded": 12,
+      "failed": 4,
+      "started": 1
+    },
+    "duplicate_keys": 0
+  },
+  "heart_clean_v1": {
+    "bytes": 44354,
+    "sha256": "f03050c322ffcd9549fad1c8958105c14a157eb7f68bb68595a2b3b60542bf39",
+    "rows": 104,
+    "statuses": {
+      "ok": 102,
+      "failed": 2
+    },
+    "duplicate_keys": 68
+  },
+  "heart_clean_v2": {
+    "bytes": 16955,
+    "sha256": "3b77eaf638de2951bfee5dae5efa5436283f01dfb068e45b36017d96c8595587",
+    "rows": 38,
+    "statuses": {
+      "started": 13,
+      "ok": 24,
+      "interrupted": 1
+    },
+    "duplicate_keys": 0
+  },
+  "paper_protocol_replication": {
+    "bytes": 46884,
+    "sha256": "e8ddc0d9e970ef7288c26be2dd1c0aad8ca4245ccef9d7779bd5bfe3be33ce78",
+    "rows": 118,
+    "statuses": {
+      "ok": 118
+    },
+    "duplicate_keys": 0
+  },
+  "component_experiments": {
+    "bytes": 1886,
+    "sha256": "038ecf5553e5794cdc3647d0b137e974970f763cb1b9dcf83963b95bc686873f",
+    "rows": 2,
+    "statuses": {
+      "ok": 2
+    },
+    "duplicate_keys": 0
+  }
+}

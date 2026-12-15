@@ -1,0 +1,67 @@
+[
+  {
+    "filename": "01_APPLICATION_INTERFACE/01_Application_Home_Page.png",
+    "title": "Default heart model home page",
+    "case": null
+  },
+  {
+    "filename": "01_APPLICATION_INTERFACE/03_Input_Interface.png",
+    "title": "Eleven cardiovascular inputs",
+    "case": null
+  },
+  {
+    "filename": "02_INPUT_AND_PREDICTION_SCREENSHOTS/TestCase_01/05_TestCase_01_Input.png",
+    "title": "Test case 01 inputs",
+    "case": 1
+  },
+  {
+    "filename": "02_INPUT_AND_PREDICTION_SCREENSHOTS/TestCase_01/07_TestCase_01_Prediction.png",
+    "title": "Test case 01 genuine prediction",
+    "case": 1
+  },
+  {
+    "filename": "02_INPUT_AND_PREDICTION_SCREENSHOTS/TestCase_02/08_TestCase_02_Input.png",
+    "title": "Test case 02 inputs",
+    "case": 2
+  },
+  {
+    "filename": "02_INPUT_AND_PREDICTION_SCREENSHOTS/TestCase_02/10_TestCase_02_Prediction.png",
+    "title": "Test case 02 genuine prediction",
+    "case": 2
+  },
+  {
+    "filename": "02_INPUT_AND_PREDICTION_SCREENSHOTS/TestCase_03/11_TestCase_03_Input.png",
+    "title": "Test case 03 inputs",
+    "case": 3
+  },
+  {
+    "filename": "02_INPUT_AND_PREDICTION_SCREENSHOTS/TestCase_03/13_TestCase_03_Prediction.png",
+    "title": "Test case 03 genuine prediction",
+    "case": 3
+  },
+  {
+    "filename": "02_INPUT_AND_PREDICTION_SCREENSHOTS/TestCase_04/14_TestCase_04_Prediction.png",
+    "title": "Test case 04 genuine prediction",
+    "case": 4
+  },
+  {
+    "filename": "02_INPUT_AND_PREDICTION_SCREENSHOTS/TestCase_05/15_TestCase_05_Prediction.png",
+    "title": "Test case 05 genuine prediction",
+    "case": 5
+  },
+  {
+    "filename": "03_ADDITIONAL_OUTPUTS/16_Prediction_Confidence.png",
+    "title": "Diabetes probability and frozen threshold",
+    "case": 5
+  },
+  {
+    "filename": "03_ADDITIONAL_OUTPUTS/20_Successful_Application_Execution.png",
+    "title": "Successful diabetes application execution",
+    "case": 5
+  },
+  {
+    "filename": "03_ADDITIONAL_OUTPUTS/19_Error_Handling.png",
+    "title": "Invalid blood-pressure input blocked",
+    "case": 6
+  }
+]

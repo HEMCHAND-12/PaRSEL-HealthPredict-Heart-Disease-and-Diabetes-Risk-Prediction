@@ -1,0 +1,18 @@
+{
+  "id": "completion_v2_20261209",
+  "jobs": ["J4", "J9", "J5", "J7"],
+  "attempt_version": "completion_v2_20261209",
+  "memory_limit_mb": 2048,
+  "service_memory_max_bytes": 3221225472,
+  "service_oom_policy": "continue; child failure is recorded, other cells are independent",
+  "stack_timeout_seconds": 1800,
+  "standalone_timeout_seconds": 600,
+  "j7_wall_seconds": 86400,
+  "threads": 1,
+  "threads_scope": "BLAS/OpenMP environment; existing estimator n_jobs/thread_count parameters are preserved",
+  "training_cache": "results/completion_training_cache",
+  "cell_error_policy": "record terminal failure and continue other prespecified cells; never retry terminal cells",
+  "recovery_review": "J4 combined diabetes stack and J5 first MWMOTE attempt have no terminal rows. Preserve original markers and use this new version. MWMOTE allocation-heavy steps have a labelled, parity-tested bounded adaptation. Per-fit RSS monitoring and a 3 GiB service limit protect the host; resource failures remain terminal failures, never retries.",
+  "selection_policy": "No model, parameter, threshold, seed or dataset selection based on test performance. Existing grid definitions unchanged.",
+  "protocol_scope": "J6 fixed A-versus-C comparison is required and complete; the exhaustive 1152-cell legacy diagnostic is retained as an optional audit, not silently represented as complete."
+}

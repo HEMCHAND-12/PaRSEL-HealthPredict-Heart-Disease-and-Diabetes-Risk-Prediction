@@ -1,0 +1,113 @@
+{
+  "version": "clean_v1",
+  "rules_sha256": "bafc8c1d87cd18f4b9d12e6c28d88239513f61b1df2273eb1649efaacbd091d1",
+  "source_rows": 70000,
+  "waterfall": [
+    {
+      "rule": "R1",
+      "rows_removed_by_rule": 0,
+      "rows_removed_by_rule_alone": 0,
+      "rows_remaining": 70000
+    },
+    {
+      "rule": "R2",
+      "rows_removed_by_rule": 24,
+      "rows_removed_by_rule_alone": 24,
+      "rows_remaining": 69976
+    },
+    {
+      "rule": "R3",
+      "rows_removed_by_rule": 229,
+      "rows_removed_by_rule_alone": 229,
+      "rows_remaining": 69747
+    },
+    {
+      "rule": "R4",
+      "rows_removed_by_rule": 1017,
+      "rows_removed_by_rule_alone": 1034,
+      "rows_remaining": 68730
+    },
+    {
+      "rule": "R5",
+      "rows_removed_by_rule": 88,
+      "rows_removed_by_rule_alone": 1236,
+      "rows_remaining": 68642
+    },
+    {
+      "rule": "R6",
+      "rows_removed_by_rule": 50,
+      "rows_removed_by_rule_alone": 53,
+      "rows_remaining": 68592
+    },
+    {
+      "rule": "R7",
+      "rows_removed_by_rule": 6,
+      "rows_removed_by_rule_alone": 7,
+      "rows_remaining": 68586
+    },
+    {
+      "rule": "R8",
+      "rows_removed_by_rule": 25,
+      "rows_removed_by_rule_alone": 74,
+      "rows_remaining": 68561
+    }
+  ],
+  "clean_final": {
+    "rows": 68561,
+    "negative": 34641,
+    "positive": 33920,
+    "negative_pct": 0.5052580913347238,
+    "positive_pct": 0.4947419086652762
+  },
+  "splits": {
+    "raw_raw": {
+      "train": {
+        "rows": 55999,
+        "negative": 28016,
+        "positive": 27983,
+        "negative_pct": 0.5002946481187164,
+        "positive_pct": 0.4997053518812836
+      },
+      "test": {
+        "rows": 14001,
+        "negative": 7005,
+        "positive": 6996,
+        "negative_pct": 0.5003214056138847,
+        "positive_pct": 0.4996785943861153
+      }
+    },
+    "clean_clean": {
+      "train": {
+        "rows": 54820,
+        "negative": 27709,
+        "positive": 27111,
+        "negative_pct": 0.5054542137905874,
+        "positive_pct": 0.49454578620941264
+      },
+      "test": {
+        "rows": 13741,
+        "negative": 6932,
+        "positive": 6809,
+        "negative_pct": 0.5044756567935376,
+        "positive_pct": 0.49552434320646244
+      }
+    },
+    "clean_rawtest": {
+      "train": {
+        "rows": 54820,
+        "negative": 27709,
+        "positive": 27111,
+        "negative_pct": 0.5054542137905874,
+        "positive_pct": 0.49454578620941264
+      },
+      "test": {
+        "rows": 14001,
+        "negative": 7005,
+        "positive": 6996,
+        "negative_pct": 0.5003214056138847,
+        "positive_pct": 0.4996785943861153
+      }
+    }
+  },
+  "clean_rawtest_definition": "Training rows are clean_v1-kept rows in the group-safe training partition. Test rows are every raw row in the same held-out predictor groups as clean_clean, including rows removed by R1-R8 within those held-out groups."
+}

@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="572.4pt" height="275.04pt" viewBox="0 0 572.4 275.04" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T11:58:34.219323</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 275.04 
+L 572.4 275.04 
+L 572.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 7.2 96.96 
+L 174.6 96.96 
+L 174.6 72.96 
+L 7.2 72.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="90.9" y="87.298242" transform="rotate(-0 90.9 87.298242)">Capability</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 174.6 96.96 
+L 425.7 96.96 
+L 425.7 72.96 
+L 174.6 72.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="300.15" y="87.298242" transform="rotate(-0 300.15 87.298242)">Implementation evidence</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 425.7 96.96 
+L 565.2 96.96 
+L 565.2 72.96 
+L 425.7 72.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="495.45" y="87.298242" transform="rotate(-0 495.45 87.298242)">Paper evidence</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 7.2 120.96 
+L 174.6 120.96 
+L 174.6 96.96 
+L 7.2 96.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="23.94" y="111.298242" transform="rotate(-0 23.94 111.298242)">Readable input labels</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 174.6 120.96 
+L 425.7 120.96 
+L 425.7 96.96 
+L 174.6 96.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="199.71" y="111.298242" transform="rotate(-0 199.71 111.298242)">Implemented in app.py</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 425.7 120.96 
+L 565.2 120.96 
+L 565.2 96.96 
+L 425.7 96.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="439.65" y="111.298242" transform="rotate(-0 439.65 111.298242)">Not established</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 7.2 144.96 
+L 174.6 144.96 
+L 174.6 120.96 
+L 7.2 120.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="23.94" y="135.298242" transform="rotate(-0 23.94 135.298242)">Heart plausibility blocking</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 174.6 144.96 
+L 425.7 144.96 
+L 425.7 120.96 
+L 174.6 120.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="199.71" y="135.298242" transform="rotate(-0 199.71 135.298242)">Implemented in app.py</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 425.7 144.96 
+L 565.2 144.96 
+L 565.2 120.96 
+L 425.7 120.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="439.65" y="135.298242" transform="rotate(-0 439.65 135.298242)">Not established</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 7.2 168.96 
+L 174.6 168.96 
+L 174.6 144.96 
+L 7.2 144.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="23.94" y="159.298242" transform="rotate(-0 23.94 159.298242)">Model integrity check</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 174.6 168.96 
+L 425.7 168.96 
+L 425.7 144.96 
+L 174.6 144.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="199.71" y="159.298242" transform="rotate(-0 199.71 159.298242)">SHA-256 pointer verification</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 425.7 168.96 
+L 565.2 168.96 
+L 565.2 144.96 
+L 425.7 144.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="439.65" y="159.298242" transform="rotate(-0 439.65 159.298242)">Not established</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 7.2 192.96 
+L 174.6 192.96 
+L 174.6 168.96 
+L 7.2 168.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="23.94" y="183.298242" transform="rotate(-0 23.94 183.298242)">Patient database</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 174.6 192.96 
+L 425.7 192.96 
+L 425.7 168.96 
+L 174.6 168.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="199.71" y="183.298242" transform="rotate(-0 199.71 183.298242)">Not implemented</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 425.7 192.96 
+L 565.2 192.96 
+L 565.2 168.96 
+L 425.7 168.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="439.65" y="183.298242" transform="rotate(-0 439.65 183.298242)">Not established</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 7.2 216.96 
+L 174.6 216.96 
+L 174.6 192.96 
+L 7.2 192.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="23.94" y="207.298242" transform="rotate(-0 23.94 207.298242)">Local inference UI</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 174.6 216.96 
+L 425.7 216.96 
+L 425.7 192.96 
+L 174.6 192.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="199.71" y="207.298242" transform="rotate(-0 199.71 207.298242)">Streamlit</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 425.7 216.96 
+L 565.2 216.96 
+L 565.2 192.96 
+L 425.7 192.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="439.65" y="207.298242" transform="rotate(-0 439.65 207.298242)">Not established</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 7.2 240.96 
+L 174.6 240.96 
+L 174.6 216.96 
+L 7.2 216.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="23.94" y="231.298242" transform="rotate(-0 23.94 231.298242)">Clinical readiness</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 174.6 240.96 
+L 425.7 240.96 
+L 425.7 216.96 
+L 174.6 216.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="199.71" y="231.298242" transform="rotate(-0 199.71 231.298242)">Not established</text>
+    </g>
+    <g id="patch_22">
+     <path d="M 425.7 240.96 
+L 565.2 240.96 
+L 565.2 216.96 
+L 425.7 216.96 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="439.65" y="231.298242" transform="rotate(-0 439.65 231.298242)">Not established</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle" x="277.2" y="17.077969" transform="rotate(-0 277.2 17.077969)">Evidence-backed capability comparison</text>
+  </g>
+ </g>
+</svg>

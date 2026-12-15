@@ -1,0 +1,100 @@
+{
+  "config_sha256": "a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7",
+  "scope": "Development data only; external labels not read; descriptive audit does not alter frozen search",
+  "tracks": {
+    "cardio_training": {
+      "metadata": {
+        "source_rows": 70000,
+        "development_rows": 55999,
+        "evaluation": "Nested CV on the existing training partition only; original test not rescored",
+        "partition_sha256": "883f2bd3edfa353cf015a55cad4aba8d7d171f2ce015c5b3385524ca578cd5c8"
+      },
+      "features": [
+        "age",
+        "gender",
+        "height",
+        "weight",
+        "ap_hi",
+        "ap_lo",
+        "cholesterol",
+        "gluc",
+        "smoke",
+        "alco",
+        "active"
+      ],
+      "class_counts": [
+        28016,
+        27983
+      ],
+      "missing_measurements": {
+        "age": 0,
+        "gender": 0,
+        "height": 0,
+        "weight": 0,
+        "ap_hi": 0,
+        "ap_lo": 0,
+        "cholesterol": 0,
+        "gluc": 0,
+        "smoke": 0,
+        "alco": 0,
+        "active": 0
+      },
+      "nonpositive_measurements": {
+        "height": 0,
+        "weight": 0,
+        "ap_hi": 3,
+        "ap_lo": 18
+      },
+      "unique_raw_predictor_groups": 55967,
+      "duplicate_predictor_rows": 32,
+      "conflicting_label_groups": 13,
+      "systolic_not_above_diastolic_rows": 1011
+    },
+    "uci_heart": {
+      "metadata": {
+        "source_rows": 303,
+        "development_rows": 303,
+        "external_rows": 294,
+        "development_rows_removed_for_shared_predictors": 0,
+        "predictor_overlap_rows_after": 0,
+        "evaluation": "Separate UCI clinical model: Cleveland development, Hungary external; not a Table 12 reproduction"
+      },
+      "features": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak"
+      ],
+      "class_counts": [
+        164,
+        139
+      ],
+      "missing_measurements": {
+        "age": 0,
+        "sex": 0,
+        "cp": 0,
+        "trestbps": 0,
+        "chol": 0,
+        "fbs": 0,
+        "restecg": 0,
+        "thalach": 0,
+        "exang": 0,
+        "oldpeak": 0
+      },
+      "nonpositive_measurements": {
+        "trestbps": 0,
+        "chol": 0,
+        "thalach": 0
+      },
+      "unique_raw_predictor_groups": 303,
+      "duplicate_predictor_rows": 0,
+      "conflicting_label_groups": 0
+    }
+  }
+}

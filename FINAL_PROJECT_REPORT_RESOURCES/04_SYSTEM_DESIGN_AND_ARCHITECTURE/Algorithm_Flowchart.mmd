@@ -1,0 +1,12 @@
+flowchart TD
+  x["Training predictors and labels"]
+  f["Grouped OOF split"]
+  p["Fold-local preprocessing, RFE and sampling"]
+  b["Four base learners produce OOF scores"]
+  m["Fit true LogitBoost on OOF matrix"]
+  r["Refit base pipeline on training rows"]
+  x --> f
+  f --> p
+  p --> b
+  b --> m
+  m --> r

@@ -1,0 +1,42 @@
+{
+  "run_key": "HEART_EXTENSION_FINAL:uci_heart:b06eacf192ffc4c073cf3d81efd6f9bd3e5c3d469e4e165a2dbc812dd46abe81:assessment_v1",
+  "scope": "Prespecified pooled Swiss/VA clinical CAD benchmark; Hungary untouched; not the app",
+  "pooled": {
+    "accuracy": 0.7708978328173375,
+    "precision": 0.88,
+    "recall": 0.8333333333333334,
+    "f1": 0.8560311284046692,
+    "roc_auc": 0.7489085772984078,
+    "pr_auc": 0.92386957725537,
+    "test_rows": 323,
+    "correct": 249,
+    "balanced_accuracy": 0.6624293785310735,
+    "majority_baseline_accuracy": 0.8173374613003096
+  },
+  "sites": {
+    "processed.switzerland.data": {
+      "accuracy": 0.8211382113821138,
+      "precision": 0.9514563106796117,
+      "recall": 0.8521739130434782,
+      "f1": 0.8990825688073395,
+      "roc_auc": 0.7706521739130434,
+      "pr_auc": 0.9799894388392203,
+      "test_rows": 123,
+      "correct": 101,
+      "balanced_accuracy": 0.6135869565217391,
+      "majority_baseline_accuracy": 0.9349593495934959
+    },
+    "processed.va.data": {
+      "accuracy": 0.74,
+      "precision": 0.8299319727891157,
+      "recall": 0.8187919463087249,
+      "f1": 0.8243243243243243,
+      "roc_auc": 0.7406237662850376,
+      "pr_auc": 0.8866783991864411,
+      "test_rows": 200,
+      "correct": 148,
+      "balanced_accuracy": 0.6642979339386761,
+      "majority_baseline_accuracy": 0.745
+    }
+  }
+}

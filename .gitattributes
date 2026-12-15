@@ -1,0 +1,2 @@
+# Preserve upstream Pima ARFF bytes, including its original comment whitespace.
+data/pima_source.arff -whitespace

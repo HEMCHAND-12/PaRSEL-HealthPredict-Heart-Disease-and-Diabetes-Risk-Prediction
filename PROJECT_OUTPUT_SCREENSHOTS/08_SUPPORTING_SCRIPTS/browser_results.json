@@ -1,0 +1,173 @@
+[
+  {
+    "id": 1,
+    "mode": "Heart disease risk",
+    "input": {
+      "age": 53.07597535934291,
+      "gender": "Woman",
+      "height": 155.0,
+      "weight": 59.5,
+      "ap_hi": 120.0,
+      "ap_lo": 85.0,
+      "cholesterol": "Normal",
+      "gluc": "Normal",
+      "smoke": "No",
+      "alco": "No",
+      "active": "Yes"
+    },
+    "result": {
+      "probability": 0.29947005045400515,
+      "threshold": 0.5,
+      "predicted_class": 0,
+      "threshold_name": "fixed_0.50"
+    },
+    "score_seconds": 0.05721959200002402,
+    "source": "splits/heart_cardio_demo_test_rows.csv data row 1",
+    "expected": "Unknown: fixture contains no outcome labels",
+    "browser_response": "PaRSEL risk demo\n\u26a0\ufe0f\n\nFor educational use only, not a medical diagnosis. Trained on a public dataset.\n\nModel\n\nPaRSEL: four paper base learners and true LogitBoost\n\nEnter the eleven cardiovascular inputs\n\nGender\n\nAge\n\nHeight\n\nWeight\n\nSystolic blood pressure\n\nDiastolic blood pressure\n\nCholesterol\n\nGlucose\n\nSmoking\n\nAlcohol use\n\nPhysical activity\n\nDecision threshold\n\nFixed threshold: 0.50\n\nFrozen threshold: 0.500000\n\nEstimate\n\nEstimated heart-disease risk probability\n\n29.9%\n\nChosen threshold: 0.500000\n\nPredicted class: 0\n\nThe model score is uncalibrated and is not a clinical assessment.",
+    "display_probability": "29.9%",
+    "status": "PASS",
+    "browser_response_seconds": 2.33667906200003
+  },
+  {
+    "id": 2,
+    "mode": "Heart disease risk",
+    "input": {
+      "age": 57.71663244353183,
+      "gender": "Woman",
+      "height": 160.0,
+      "weight": 59.0,
+      "ap_hi": 130.0,
+      "ap_lo": 90.0,
+      "cholesterol": "Normal",
+      "gluc": "Normal",
+      "smoke": "No",
+      "alco": "No",
+      "active": "Yes"
+    },
+    "result": {
+      "probability": 0.5888966065396273,
+      "threshold": 0.5,
+      "predicted_class": 1,
+      "threshold_name": "fixed_0.50"
+    },
+    "score_seconds": 0.019233718999998928,
+    "source": "splits/heart_cardio_demo_test_rows.csv data row 2",
+    "expected": "Unknown: fixture contains no outcome labels",
+    "browser_response": "PaRSEL risk demo\n\u26a0\ufe0f\n\nFor educational use only, not a medical diagnosis. Trained on a public dataset.\n\nModel\n\nPaRSEL: four paper base learners and true LogitBoost\n\nEnter the eleven cardiovascular inputs\n\nGender\n\nAge\n\nHeight\n\nWeight\n\nSystolic blood pressure\n\nDiastolic blood pressure\n\nCholesterol\n\nGlucose\n\nSmoking\n\nAlcohol use\n\nPhysical activity\n\nDecision threshold\n\nFixed threshold: 0.50\n\nFrozen threshold: 0.500000\n\nEstimate\n\nEstimated heart-disease risk probability\n\n58.9%\n\nChosen threshold: 0.500000\n\nPredicted class: 1\n\nThe model score is uncalibrated and is not a clinical assessment.",
+    "display_probability": "58.9%",
+    "status": "PASS",
+    "browser_response_seconds": 2.41138635599998
+  },
+  {
+    "id": 3,
+    "mode": "Heart disease risk",
+    "input": {
+      "age": 41.42094455852156,
+      "gender": "Man",
+      "height": 175.0,
+      "weight": 88.0,
+      "ap_hi": 120.0,
+      "ap_lo": 80.0,
+      "cholesterol": "Above normal",
+      "gluc": "Normal",
+      "smoke": "No",
+      "alco": "No",
+      "active": "Yes"
+    },
+    "result": {
+      "probability": 0.447041793967568,
+      "threshold": 0.5,
+      "predicted_class": 0,
+      "threshold_name": "fixed_0.50"
+    },
+    "score_seconds": 0.018872771000019384,
+    "source": "splits/heart_cardio_demo_test_rows.csv data row 3",
+    "expected": "Unknown: fixture contains no outcome labels",
+    "browser_response": "PaRSEL risk demo\n\u26a0\ufe0f\n\nFor educational use only, not a medical diagnosis. Trained on a public dataset.\n\nModel\n\nPaRSEL: four paper base learners and true LogitBoost\n\nEnter the eleven cardiovascular inputs\n\nGender\n\nAge\n\nHeight\n\nWeight\n\nSystolic blood pressure\n\nDiastolic blood pressure\n\nCholesterol\n\nGlucose\n\nSmoking\n\nAlcohol use\n\nPhysical activity\n\nDecision threshold\n\nFixed threshold: 0.50\n\nFrozen threshold: 0.500000\n\nEstimate\n\nEstimated heart-disease risk probability\n\n44.7%\n\nChosen threshold: 0.500000\n\nPredicted class: 0\n\nThe model score is uncalibrated and is not a clinical assessment.",
+    "display_probability": "44.7%",
+    "status": "PASS",
+    "browser_response_seconds": 1.8176853520000122
+  },
+  {
+    "id": 4,
+    "mode": "Diabetes risk",
+    "input": {
+      "gender": "Male",
+      "age": 28.0,
+      "hypertension": "No",
+      "heart_disease": "No",
+      "smoking_history": "never",
+      "bmi": 23.0,
+      "HbA1c_level": 5.0,
+      "blood_glucose_level": 100.0
+    },
+    "result": {
+      "probability": 0.0007099389933069179,
+      "threshold": 0.5864952594197529,
+      "predicted_class": 0,
+      "threshold_name": "max_f1"
+    },
+    "score_seconds": 0.022507113000017398,
+    "source": "Constructed valid demonstration profile",
+    "expected": "Unknown: no independently measured outcome",
+    "browser_response": "PaRSEL risk demo\n\u26a0\ufe0f\n\nFor educational use only, not a medical diagnosis. Trained on a public dataset.\n\nModel\n\nEnter the eight model inputs\n\nGender\n\nAge\n\nHypertension\n\nHeart disease\n\nSmoking history\n\nBMI\n\nHbA1c level\n\nBlood glucose level\n\nDecision threshold\n\nDefault: validation max-F1\n\nScreening: validation recall \u2265 0.90\n\nFrozen threshold: 0.586495\n\nEstimate\n\nEstimated diabetes-risk probability\n\n0.1%\n\nChosen threshold: 0.586495\n\nPredicted class: 0\n\nThe probability score is uncalibrated and is not a clinical assessment.",
+    "display_probability": "0.1%",
+    "status": "PASS",
+    "browser_response_seconds": 1.7577439069999627
+  },
+  {
+    "id": 5,
+    "mode": "Diabetes risk",
+    "input": {
+      "gender": "Female",
+      "age": 65.0,
+      "hypertension": "Yes",
+      "heart_disease": "Yes",
+      "smoking_history": "former",
+      "bmi": 35.0,
+      "HbA1c_level": 8.5,
+      "blood_glucose_level": 250.0
+    },
+    "result": {
+      "probability": 0.9977255080053812,
+      "threshold": 0.5864952594197529,
+      "predicted_class": 1,
+      "threshold_name": "max_f1"
+    },
+    "score_seconds": 0.023772598999983074,
+    "source": "Constructed valid demonstration profile",
+    "expected": "Unknown: no independently measured outcome",
+    "browser_response": "PaRSEL risk demo\n\u26a0\ufe0f\n\nFor educational use only, not a medical diagnosis. Trained on a public dataset.\n\nModel\n\nEnter the eight model inputs\n\nGender\n\nAge\n\nHypertension\n\nHeart disease\n\nSmoking history\n\nBMI\n\nHbA1c level\n\nBlood glucose level\n\nDecision threshold\n\nDefault: validation max-F1\n\nScreening: validation recall \u2265 0.90\n\nFrozen threshold: 0.586495\n\nEstimate\n\nEstimated diabetes-risk probability\n\n99.8%\n\nChosen threshold: 0.586495\n\nPredicted class: 1\n\nThe probability score is uncalibrated and is not a clinical assessment.",
+    "display_probability": "99.8%",
+    "status": "PASS",
+    "browser_response_seconds": 4.299019699999917
+  },
+  {
+    "id": 6,
+    "mode": "Heart disease risk",
+    "input": {
+      "age": 53.07597535934291,
+      "gender": "Woman",
+      "height": 155.0,
+      "weight": 59.5,
+      "ap_hi": 120.0,
+      "ap_lo": 120.0,
+      "cholesterol": "Normal",
+      "gluc": "Normal",
+      "smoke": "No",
+      "alco": "No",
+      "active": "Yes"
+    },
+    "result": null,
+    "score_seconds": null,
+    "source": "Case 01 with diastolic pressure equal to systolic pressure",
+    "expected": "Prediction blocked",
+    "warnings": [
+      "Diastolic blood pressure must be lower than systolic blood pressure."
+    ],
+    "status": "PASS",
+    "browser_response": "Prediction blocked. Correct the highlighted input values first.",
+    "browser_response_seconds": 1.2838448180000341
+  }
+]

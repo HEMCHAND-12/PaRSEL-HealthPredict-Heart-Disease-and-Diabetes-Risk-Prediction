@@ -1,0 +1,7 @@
+# Results Interpretation
+
+There are three distinct reporting scopes: current heart configuration metrics recorded in its model card and tuning ledger; legacy heart pipeline scores saved for 14,000 rows; and diabetes deployment scores saved for 20,001 rows. The current heart card describes a training-only deterministic packaged refit whose earlier configuration was assessed on 14,001 held-out rows. Its recorded metrics do not constitute a new assessment of the serialized refit. A confusion matrix for the legacy pipeline cannot be attached to the current model.
+
+The returned scores are uncalibrated and are not medical diagnoses. Public dataset provenance is stronger for native Pima and UCI cohorts than for the two large app CSV snapshots. Cardiovascular raw records include implausible pressures and body measurements. Numeric gender labels in the cardio UI are inferred and not authenticated by an original codebook. Identical-predictor grouping reduces a leakage route but cannot establish patient-level independence without patient identifiers. Historical exploratory and intentionally leaky protocol results must not be presented as clean deployment estimates.
+
+Evidence: copied app.py, scripts, model cards, configuration JSON and result ledgers under 15_SUPPORTING_DATA_AND_SCRIPTS/Source_Evidence and Evaluation_Source_Data. Original relative paths in prose refer to the inspected project; report figure and table links are package-relative.

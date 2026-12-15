@@ -1,0 +1,3 @@
+# Base Paper Summary
+
+Verified base-paper identity: A. Noor, N. Javaid, N. Alrajeh, B. Mansoor, A. Khaqan and S. H. Bouk, IEEE Access 11, 116026–116045 (2023), DOI 10.1109/ACCESS.2023.3325681. The institutional abstract supports the four-base-learner stacking design, LogitBoost, feature reduction and oversampling. It reports 97% accuracy and 98% ROC-AUC. The requested 98% accuracy comparison requires a specific full-paper table; the local configuration notes refer to Table 12 but its exact dataset snapshot is unverified. [Verified institutional record](https://digitalcommons.odu.edu/cybersecurity-pubs/2/).

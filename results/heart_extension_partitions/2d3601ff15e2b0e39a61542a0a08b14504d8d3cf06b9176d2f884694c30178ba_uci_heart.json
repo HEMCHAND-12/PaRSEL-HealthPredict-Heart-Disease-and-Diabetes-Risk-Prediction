@@ -1,0 +1,41 @@
+{
+  "development_source": "Cleveland",
+  "development_rows": 303,
+  "external_sites": [
+    "processed.switzerland.data",
+    "processed.va.data"
+  ],
+  "external_rows": 323,
+  "removed_development_overlap_rows": 0,
+  "grouping": "Raw shared ten predictors, before learned transformations",
+  "external_labels_read": false,
+  "features": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "thal"
+  ],
+  "external_missing_predictors": {
+    "age": 0,
+    "sex": 0,
+    "cp": 0,
+    "trestbps": 58,
+    "chol": 7,
+    "fbs": 82,
+    "restecg": 1,
+    "thalach": 54,
+    "exang": 54,
+    "oldpeak": 62,
+    "slope": 119,
+    "thal": 218
+  },
+  "scope": "Clinical CAD extension including diagnostic slope/thal, excluding angiographic ca; not the app or Table 12"
+}

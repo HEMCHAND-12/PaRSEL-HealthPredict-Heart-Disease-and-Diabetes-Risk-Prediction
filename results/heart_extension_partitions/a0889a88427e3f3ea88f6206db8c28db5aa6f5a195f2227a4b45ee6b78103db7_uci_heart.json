@@ -1,0 +1,8 @@
+{
+  "source_rows": 303,
+  "development_rows": 303,
+  "external_rows": 294,
+  "development_rows_removed_for_shared_predictors": 0,
+  "predictor_overlap_rows_after": 0,
+  "evaluation": "Separate UCI clinical model: Cleveland development, Hungary external; not a Table 12 reproduction"
+}

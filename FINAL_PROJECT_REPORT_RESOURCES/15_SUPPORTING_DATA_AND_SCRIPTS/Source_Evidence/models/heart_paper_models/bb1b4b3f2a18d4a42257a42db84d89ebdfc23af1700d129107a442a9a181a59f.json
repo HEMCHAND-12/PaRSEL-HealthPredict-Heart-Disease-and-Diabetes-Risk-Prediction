@@ -1,0 +1,171 @@
+{
+  "model_name": "PaRSEL: four paper base learners and true LogitBoost",
+  "evaluated_run_key": "TUNED:heart:21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c:1c46c56cc4ce89aae5e23c9c975fbb5c9945bed90f6060e3bf9d5b46472117fb:search_v1",
+  "source_sha256": "21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c",
+  "config_sha256": "1c46c56cc4ce89aae5e23c9c975fbb5c9945bed90f6060e3bf9d5b46472117fb",
+  "selected_candidate": {
+    "id": "canonical_true_rfe",
+    "model": "PaRSEL",
+    "reducer": "RFE",
+    "base_overrides": {
+      "PAC": {
+        "C": 1.6063676259174505e-05,
+        "max_iter": 2000,
+        "random_state": 30
+      },
+      "Ridge": {
+        "alpha": 7.3,
+        "solver": "saga",
+        "random_state": 42
+      },
+      "SGD": {
+        "alpha": 0.000745,
+        "loss": "perceptron",
+        "penalty": "l2",
+        "max_iter": 3000,
+        "random_state": 42
+      },
+      "XGBoost": {
+        "learning_rate": 0.05820509320520235,
+        "n_estimators": 57,
+        "max_depth": 7,
+        "subsample": 0.5343885211152184,
+        "colsample_bytree": 0.730893825622149,
+        "random_state": 42,
+        "n_jobs": 4,
+        "tree_method": "hist",
+        "eval_metric": "logloss"
+      }
+    },
+    "meta": "LogitBoost_true",
+    "meta_parameters": {
+      "n_estimators": 50,
+      "learning_rate": 1.0,
+      "max_depth": 1,
+      "random_state": 42
+    }
+  },
+  "selection_metric": "accuracy",
+  "thresholds": {
+    "fixed_0.50": 0.5
+  },
+  "default_threshold": "fixed_0.50",
+  "training_input_ranges": {
+    "age": [
+      29.56331279945243,
+      64.88980150581793
+    ],
+    "gender": [
+      1.0,
+      2.0
+    ],
+    "height": [
+      55.0,
+      250.0
+    ],
+    "weight": [
+      10.0,
+      200.0
+    ],
+    "ap_hi": [
+      -150.0,
+      16020.0
+    ],
+    "ap_lo": [
+      -70.0,
+      11000.0
+    ],
+    "cholesterol": [
+      1.0,
+      3.0
+    ],
+    "gluc": [
+      1.0,
+      3.0
+    ],
+    "smoke": [
+      0.0,
+      1.0
+    ],
+    "alco": [
+      0.0,
+      1.0
+    ],
+    "active": [
+      0.0,
+      1.0
+    ]
+  },
+  "sampling_audit": [
+    {
+      "class_counts_before": [
+        22412,
+        22386
+      ],
+      "class_counts_after": [
+        22412,
+        22412
+      ]
+    },
+    {
+      "class_counts_before": [
+        22413,
+        22387
+      ],
+      "class_counts_after": [
+        22413,
+        22413
+      ]
+    },
+    {
+      "class_counts_before": [
+        22413,
+        22387
+      ],
+      "class_counts_after": [
+        22413,
+        22413
+      ]
+    },
+    {
+      "class_counts_before": [
+        22413,
+        22386
+      ],
+      "class_counts_after": [
+        22413,
+        22413
+      ]
+    },
+    {
+      "class_counts_before": [
+        22413,
+        22386
+      ],
+      "class_counts_after": [
+        22413,
+        22413
+      ]
+    },
+    {
+      "class_counts_before": [
+        28016,
+        27983
+      ],
+      "class_counts_after": [
+        28016,
+        28016
+      ]
+    }
+  ],
+  "artifact": "models/heart_paper_models/bb1b4b3f2a18d4a42257a42db84d89ebdfc23af1700d129107a442a9a181a59f.joblib",
+  "artifact_sha256": "a182cc9fd6c9e0089c31ce9e308ddeb36c18053f67cf885fced47dc2399f606a",
+  "recorded_configuration_metrics": {
+    "accuracy": "0.7330190700664239",
+    "roc_auc": "0.799329738335233",
+    "precision": "0.7734138972809668",
+    "recall": "0.6586620926243568",
+    "f1": "0.7114404817044928"
+  },
+  "scope": "Training-only deterministic refit of the training-CV winner. Metrics belong to its earlier recorded configuration evaluation; this serialized refit was not scored on the test set again."
+}

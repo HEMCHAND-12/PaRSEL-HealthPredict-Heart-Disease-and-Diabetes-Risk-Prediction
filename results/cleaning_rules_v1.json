@@ -1,0 +1,18 @@
+{
+  "version": "clean_v1",
+  "scope": "HEART cardiovascular track",
+  "rules": [
+    {"id": "R1", "rule": "drop rows with missing values in any of the 12 columns"},
+    {"id": "R2", "rule": "drop exact duplicate rows (all 12 columns, ignoring the id column)"},
+    {"id": "R3", "rule": "systolic (ap_hi) must satisfy 70 <= ap_hi <= 250"},
+    {"id": "R4", "rule": "diastolic (ap_lo) must satisfy 40 <= ap_lo <= 150"},
+    {"id": "R5", "rule": "ap_hi must be greater than ap_lo"},
+    {"id": "R6", "rule": "height must satisfy 120 <= height <= 220 cm"},
+    {"id": "R7", "rule": "weight must satisfy 30 <= weight <= 200 kg"},
+    {"id": "R8", "rule": "BMI (weight / (height/100)^2) must satisfy 12 <= BMI <= 60"}
+  ],
+  "notes": [
+    "Rules are fixed constants and are applied in R1 through R8 order.",
+    "No percentile-based cut-offs are part of clean_v1."
+  ]
+}

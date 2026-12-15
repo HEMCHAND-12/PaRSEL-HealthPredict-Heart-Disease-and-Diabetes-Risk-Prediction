@@ -1,0 +1,15 @@
+flowchart TD
+  r["Public source datasets"]
+  t["Existing offline training scripts"]
+  m["Frozen models and JSON cards"]
+  a["Streamlit inference application"]
+  e["Saved predictions and experiment ledgers"]
+  p["Read-only report generation"]
+  o["Educational outputs and report assets"]
+  r --> t
+  t --> m
+  t --> e
+  m --> a
+  e --> p
+  a --> o
+  p --> o

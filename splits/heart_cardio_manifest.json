@@ -1,0 +1,7 @@
+{
+  "source_sha256": "21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c",
+  "seed": 42,
+  "train_rows": 56000,
+  "test_rows": 14000,
+  "target": "cardio"
+}

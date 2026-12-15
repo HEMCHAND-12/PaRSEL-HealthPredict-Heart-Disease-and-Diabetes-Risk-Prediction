@@ -1,0 +1,12 @@
+flowchart TD
+  r["Load dataset and identify target"]
+  g["Create declared partition"]
+  c["Train-only CV and frozen selection"]
+  e["Once-only historical assessment"]
+  m["Package model and record provenance"]
+  a["Load saved model for inference"]
+  r --> g
+  g --> c
+  c --> e
+  e --> m
+  m --> a

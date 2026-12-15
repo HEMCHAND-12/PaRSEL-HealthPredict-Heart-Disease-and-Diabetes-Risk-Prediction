@@ -1,0 +1,30 @@
+{
+  "search_key": "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7",
+  "track": "cardio_training",
+  "candidate": {
+    "id": "lightgbm_regularized",
+    "model": "LightGBM",
+    "parameters": {
+      "n_estimators": 400,
+      "learning_rate": 0.03,
+      "num_leaves": 31,
+      "min_child_samples": 100,
+      "reg_lambda": 5.0,
+      "colsample_bytree": 0.8
+    },
+    "track_parameters": {
+      "uci_heart": {
+        "min_child_samples": 15
+      }
+    }
+  },
+  "selection_cv_mean": 0.736209562566302,
+  "cv_run_keys": [
+    "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:cardio_training:training_cv:full_development:lightgbm_regularized:fold0",
+    "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:cardio_training:training_cv:full_development:lightgbm_regularized:fold1",
+    "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:cardio_training:training_cv:full_development:lightgbm_regularized:fold2"
+  ],
+  "external_results_consulted": false,
+  "selection_metric": "training CV accuracy",
+  "threshold": 0.5
+}

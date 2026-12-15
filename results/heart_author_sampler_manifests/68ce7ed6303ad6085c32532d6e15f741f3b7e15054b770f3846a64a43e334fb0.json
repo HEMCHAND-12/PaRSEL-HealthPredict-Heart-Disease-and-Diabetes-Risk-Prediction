@@ -1,0 +1,106 @@
+{
+  "config": {
+    "id": "heart_author_sampler_cv_v1",
+    "scope": "Fixed sampler-source comparison on existing cardiovascular training split only; not a Table 12 reproduction and not a final model selection",
+    "dataset": "splits/heart_cardio_train.csv",
+    "sampler_config_sha256": "2b8ff3023362dfcd5491e61c8f595639a07149d1b7aba8162704d97133454c48",
+    "seed": 42,
+    "folds": 3,
+    "stack_oof_folds": 3,
+    "threshold": 0.5,
+    "timeout_seconds": 1800,
+    "memory_limit_mb": 2048,
+    "selection": "None. Report grouped training-CV folds for four frozen configurations; do not select based on the prior held-out test.",
+    "candidates": [
+      {
+        "id": "no_sampling",
+        "model": "PaRSEL",
+        "reducer": "LDA",
+        "sampler": "none",
+        "meta_parameters": {
+          "n_estimators": 50,
+          "learning_rate": 1.0,
+          "max_depth": 1,
+          "random_state": 42
+        },
+        "base_overrides": {
+          "XGBoost": {
+            "n_jobs": 1
+          }
+        }
+      },
+      {
+        "id": "prowras_project_reimplementation",
+        "model": "PaRSEL",
+        "reducer": "LDA",
+        "sampler": "ProWRAS_reimplementation",
+        "meta_parameters": {
+          "n_estimators": 50,
+          "learning_rate": 1.0,
+          "max_depth": 1,
+          "random_state": 42
+        },
+        "base_overrides": {
+          "XGBoost": {
+            "n_jobs": 1
+          }
+        }
+      },
+      {
+        "id": "prowras_author_source_llv",
+        "model": "PaRSEL",
+        "reducer": "LDA",
+        "sampler": "ProWRAS_author_source",
+        "scheme": "LLV",
+        "meta_parameters": {
+          "n_estimators": 50,
+          "learning_rate": 1.0,
+          "max_depth": 1,
+          "random_state": 42
+        },
+        "base_overrides": {
+          "XGBoost": {
+            "n_jobs": 1
+          }
+        }
+      },
+      {
+        "id": "loras_author_source",
+        "model": "PaRSEL",
+        "reducer": "LDA",
+        "sampler": "LoRAS_author_source",
+        "meta_parameters": {
+          "n_estimators": 50,
+          "learning_rate": 1.0,
+          "max_depth": 1,
+          "random_state": 42
+        },
+        "base_overrides": {
+          "XGBoost": {
+            "n_jobs": 1
+          }
+        }
+      }
+    ]
+  },
+  "config_sha256": "68ce7ed6303ad6085c32532d6e15f741f3b7e15054b770f3846a64a43e334fb0",
+  "data_sha256": {
+    "splits/heart_cardio_train.csv": "30dd54fdda10e11498cdfa7c92ef24cb0447e1de795dea41cff480701e8fa88d",
+    "splits/heart_cardio_manifest.json": "88d0ea3c0fc48c30937d86171a405ae90aed7270cc502afb22a3e0ce30b26350"
+  },
+  "sampler_source_sha256": {
+    "external/sampler_sources/prowras_3f8c72485c78b020acab54681f3dcd57f8ea4761_prowras.py": "49b0ae5202faf37f2201bc48b8364862c174c969ce36724570c86191ef201887",
+    "external/sampler_sources/prowras_3f8c72485c78b020acab54681f3dcd57f8ea4761_setup.py": "f16b9b46afa84b8cde4335a44d2d4ccc42d6fca874c8af068c093484b90f4ab7",
+    "external/sampler_sources/loras_a75c6c3ee1556e0d916f6a64235e270b44c1312a_loras.py": "ba28e0e2c0a6a49504fb71ea7f3a526327eb0324eaa7e8aa8382362c638e267b",
+    "external/sampler_sources/loras_a75c6c3ee1556e0d916f6a64235e270b44c1312a_LICENSE": "3cb025363b87d613d69c043ae7d19b6ab05d061da11e5b05752520977788ee41"
+  },
+  "code_sha256": "b4b0f0b4df238a871ff26dc5ede5e925deaa1cd588d234a76aa8587b17731902",
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "imbalanced-learn": "0.14.2",
+    "xgboost": "2.1.4"
+  },
+  "evaluation": "Fixed 3-fold grouped CV on heart_cardio_train.csv only; no original test partition read or scored"
+}

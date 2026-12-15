@@ -1,0 +1,63 @@
+{
+  "Diabetes deployed": {
+    "source": "results/final_model_test_predictions.csv",
+    "threshold": 0.5864952594197529,
+    "rows": 20001,
+    "confusion_matrix": [
+      [
+        18265,
+        36
+      ],
+      [
+        575,
+        1125
+      ]
+    ],
+    "metrics": {
+      "accuracy": 0.9694515274236288,
+      "precision": 0.9689922480620154,
+      "recall": 0.6617647058823529,
+      "f1": 0.7864383082838169,
+      "roc_auc": 0.9709521176920578,
+      "average_precision": 0.85637447392162,
+      "balanced_accuracy": 0.8298988001298546
+    },
+    "evidence": "recomputed from existing saved scores"
+  },
+  "Heart legacy pipeline": {
+    "source": "results/heart_model_test_predictions.csv",
+    "threshold": 0.3697332228393231,
+    "rows": 14000,
+    "confusion_matrix": [
+      [
+        4237,
+        2767
+      ],
+      [
+        1359,
+        5637
+      ]
+    ],
+    "metrics": {
+      "accuracy": 0.7052857142857143,
+      "precision": 0.6707520228462637,
+      "recall": 0.8057461406518011,
+      "f1": 0.7320779220779221,
+      "roc_auc": 0.7878264919433444,
+      "average_precision": 0.7679316754077494,
+      "balanced_accuracy": 0.7053430874589673
+    },
+    "evidence": "recomputed from existing saved scores"
+  },
+  "Heart currently selected configuration": {
+    "assessment": "Heart currently selected configuration",
+    "scope": "historical configuration measurement; packaged refit not re-evaluated",
+    "test_rows": 14001,
+    "threshold": 0.5,
+    "accuracy": 0.7330190700664239,
+    "roc_auc": 0.799329738335233,
+    "precision": 0.7734138972809668,
+    "recall": 0.6586620926243568,
+    "f1": 0.7114404817044928
+  }
+}

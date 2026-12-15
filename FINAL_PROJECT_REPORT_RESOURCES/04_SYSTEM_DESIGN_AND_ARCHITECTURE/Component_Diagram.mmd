@@ -1,0 +1,15 @@
+flowchart TD
+  a["app.py: user interface"]
+  m["models/: inference artifacts"]
+  s["scripts/: algorithms and experiments"]
+  c["configs/: frozen specifications"]
+  d["data/ and splits/: source and partitions"]
+  r["results/: append-only evidence"]
+  t["tests/: verification"]
+  a --> m
+  s --> m
+  c --> s
+  d --> s
+  s --> r
+  t --> a
+  t --> s

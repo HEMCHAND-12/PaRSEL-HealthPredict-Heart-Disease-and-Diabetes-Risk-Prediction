@@ -1,0 +1,13 @@
+flowchart TD
+  i["Raw heart features; age in years"]
+  c["Saved numeric IQR clipping"]
+  n["Median imputation and standard scaling"]
+  k["Most-frequent imputation and one-hot encoding"]
+  j["Concatenate transformed columns"]
+  r["Saved RFE feature subset"]
+  i --> c
+  c --> n
+  c --> k
+  n --> j
+  k --> j
+  j --> r

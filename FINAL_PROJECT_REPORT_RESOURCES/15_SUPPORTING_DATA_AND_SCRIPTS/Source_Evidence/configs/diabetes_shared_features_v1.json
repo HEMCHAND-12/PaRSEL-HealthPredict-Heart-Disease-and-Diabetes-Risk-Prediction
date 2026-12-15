@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "diabetes_shared_features_v1",
+  "development_source": "data/diabetes_prediction_dataset.csv",
+  "external_source": "data/pima.csv",
+  "external_source_reference": "https://www.openml.org/d/37",
+  "external_provenance_file": "data/pima.provenance.json",
+  "features": [
+    "age",
+    "bmi",
+    "glucose"
+  ],
+  "development_mapping": {
+    "age": "age",
+    "bmi": "bmi",
+    "glucose": "blood_glucose_level"
+  },
+  "pima_columns": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age",
+    "Outcome"
+  ],
+  "pima_mapping": {
+    "age": "Age",
+    "bmi": "BMI",
+    "glucose": "Glucose"
+  },
+  "zero_as_missing": [
+    "bmi",
+    "glucose"
+  ],
+  "seed": 42,
+  "development_split_folds": 5,
+  "development_holdout": "reserved, not scored or used for selection",
+  "model": {
+    "name": "LogisticRegression",
+    "C": 1.0,
+    "max_iter": 1000,
+    "random_state": 42
+  },
+  "threshold": 0.5,
+  "timeout_seconds": 600,
+  "measurement_warning": "Pima glucose is two-hour OGTT plasma glucose; development blood_glucose_level has no verified equivalent test definition. This is a cross-measurement and population-shift experiment, not validation of the final eight-feature model."
+}

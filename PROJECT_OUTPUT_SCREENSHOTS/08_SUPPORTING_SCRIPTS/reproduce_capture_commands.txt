@@ -1,0 +1,13 @@
+# Terminal 1: launch the original application
+cd "/home/hemchand/Major project"
+.venv/bin/python -m streamlit run app.py --server.address 127.0.0.1 --server.port 8501 --server.headless true --browser.gatherUsageStats false
+
+# Terminal 2: use isolated browser tooling; does not change project dependencies
+cd "/home/hemchand/Major project"
+python3 -m venv /tmp/project-screenshot-tools
+/tmp/project-screenshot-tools/bin/pip install playwright
+# Chrome must exist at /usr/bin/google-chrome
+.venv/bin/python PROJECT_OUTPUT_SCREENSHOTS/08_SUPPORTING_SCRIPTS/prepare_tests.py
+/tmp/project-screenshot-tools/bin/python PROJECT_OUTPUT_SCREENSHOTS/08_SUPPORTING_SCRIPTS/capture_browser.py
+.venv/bin/python -m pytest tests/test_app.py -q
+.venv/bin/python PROJECT_OUTPUT_SCREENSHOTS/08_SUPPORTING_SCRIPTS/build_documentation.py

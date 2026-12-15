@@ -1,0 +1,7 @@
+# Training Testing Methodology
+
+There are three distinct reporting scopes: current heart configuration metrics recorded in its model card and tuning ledger; legacy heart pipeline scores saved for 14,000 rows; and diabetes deployment scores saved for 20,001 rows. The current heart card describes a training-only deterministic packaged refit whose earlier configuration was assessed on 14,001 held-out rows. Its recorded metrics do not constitute a new assessment of the serialized refit. A confusion matrix for the legacy pipeline cannot be attached to the current model.
+
+The current heart configuration has 55,999 training and 14,001 assessment rows under a grouped split. Diabetes deployment uses 79,999 training and 20,001 test rows retaining source duplicates in the paper-faithful grouped outer partition. Its internal stack uses StratifiedKFold, not StratifiedGroupKFold, so the outer grouped boundary does not guarantee duplicate-predictor isolation within every internal OOF fold. Legacy cardio uses a stratified 56,000/14,000 split. Deduplicated diabetes experiments use additional distinct partitions and are not the deployed diabetes artifact.
+
+Evidence: copied app.py, scripts, model cards, configuration JSON and result ledgers under 15_SUPPORTING_DATA_AND_SCRIPTS/Source_Evidence and Evaluation_Source_Data. Original relative paths in prose refer to the inspected project; report figure and table links are package-relative.

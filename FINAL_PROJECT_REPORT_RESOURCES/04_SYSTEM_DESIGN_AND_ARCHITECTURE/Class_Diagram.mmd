@@ -1,0 +1,13 @@
+flowchart TD
+  p["PaperHeartPaRSEL: predict_proba, predict"]
+  h["HeartPreprocessor: transform"]
+  r["RFE: transform"]
+  b["Four fitted base estimators"]
+  l["LogitBoostClassifier: predict_proba"]
+  f["FinalPaRSEL: diabetes estimator"]
+  g["GradientBoostingClassifier: meta"]
+  p --> h
+  p --> r
+  p --> b
+  p --> l
+  f --> g

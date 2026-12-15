@@ -1,0 +1,18 @@
+# Direct runtime dependencies pinned for the reproduction environment.
+pandas==3.0.6
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+xgboost==2.1.4
+lightgbm==4.7.0
+catboost==1.2.10
+smote-variants==1.0.1
+metric-learn==0.7.0
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Test and lint tools.
+pytest==9.1.1
+ruff==0.16.9
+streamlit>=1.41,<2.0

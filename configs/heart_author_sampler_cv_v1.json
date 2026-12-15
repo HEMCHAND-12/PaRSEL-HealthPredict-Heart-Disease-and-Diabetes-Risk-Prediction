@@ -1,0 +1,84 @@
+{
+  "id": "heart_author_sampler_cv_v1",
+  "scope": "Fixed sampler-source comparison on existing cardiovascular training split only; not a Table 12 reproduction and not a final model selection",
+  "dataset": "splits/heart_cardio_train.csv",
+  "sampler_config_sha256": "2b8ff3023362dfcd5491e61c8f595639a07149d1b7aba8162704d97133454c48",
+  "seed": 42,
+  "folds": 3,
+  "stack_oof_folds": 3,
+  "threshold": 0.5,
+  "timeout_seconds": 1800,
+  "memory_limit_mb": 2048,
+  "selection": "None. Report grouped training-CV folds for four frozen configurations; do not select based on the prior held-out test.",
+  "candidates": [
+    {
+      "id": "no_sampling",
+      "model": "PaRSEL",
+      "reducer": "LDA",
+      "sampler": "none",
+      "meta_parameters": {
+        "n_estimators": 50,
+        "learning_rate": 1.0,
+        "max_depth": 1,
+        "random_state": 42
+      },
+      "base_overrides": {
+        "XGBoost": {
+          "n_jobs": 1
+        }
+      }
+    },
+    {
+      "id": "prowras_project_reimplementation",
+      "model": "PaRSEL",
+      "reducer": "LDA",
+      "sampler": "ProWRAS_reimplementation",
+      "meta_parameters": {
+        "n_estimators": 50,
+        "learning_rate": 1.0,
+        "max_depth": 1,
+        "random_state": 42
+      },
+      "base_overrides": {
+        "XGBoost": {
+          "n_jobs": 1
+        }
+      }
+    },
+    {
+      "id": "prowras_author_source_llv",
+      "model": "PaRSEL",
+      "reducer": "LDA",
+      "sampler": "ProWRAS_author_source",
+      "scheme": "LLV",
+      "meta_parameters": {
+        "n_estimators": 50,
+        "learning_rate": 1.0,
+        "max_depth": 1,
+        "random_state": 42
+      },
+      "base_overrides": {
+        "XGBoost": {
+          "n_jobs": 1
+        }
+      }
+    },
+    {
+      "id": "loras_author_source",
+      "model": "PaRSEL",
+      "reducer": "LDA",
+      "sampler": "LoRAS_author_source",
+      "meta_parameters": {
+        "n_estimators": 50,
+        "learning_rate": 1.0,
+        "max_depth": 1,
+        "random_state": 42
+      },
+      "base_overrides": {
+        "XGBoost": {
+          "n_jobs": 1
+        }
+      }
+    }
+  ]
+}

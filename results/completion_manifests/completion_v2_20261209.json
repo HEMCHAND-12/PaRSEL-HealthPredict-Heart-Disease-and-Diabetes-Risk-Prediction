@@ -1,0 +1,41 @@
+{
+  "config": {
+    "id": "completion_v2_20261209",
+    "jobs": [
+      "J4",
+      "J9",
+      "J5",
+      "J7"
+    ],
+    "attempt_version": "completion_v2_20261209",
+    "memory_limit_mb": 2048,
+    "service_memory_max_bytes": 3221225472,
+    "service_oom_policy": "continue; child failure is recorded, other cells are independent",
+    "stack_timeout_seconds": 1800,
+    "standalone_timeout_seconds": 600,
+    "j7_wall_seconds": 86400,
+    "threads": 1,
+    "threads_scope": "BLAS/OpenMP environment; existing estimator n_jobs/thread_count parameters are preserved",
+    "training_cache": "results/completion_training_cache",
+    "cell_error_policy": "record terminal failure and continue other prespecified cells; never retry terminal cells",
+    "recovery_review": "J4 combined diabetes stack and J5 first MWMOTE attempt have no terminal rows. Preserve original markers and use this new version. MWMOTE allocation-heavy steps have a labelled, parity-tested bounded adaptation. Per-fit RSS monitoring and a 3 GiB service limit protect the host; resource failures remain terminal failures, never retries.",
+    "selection_policy": "No model, parameter, threshold, seed or dataset selection based on test performance. Existing grid definitions unchanged.",
+    "protocol_scope": "J6 fixed A-versus-C comparison is required and complete; the exhaustive 1152-cell legacy diagnostic is retained as an optional audit, not silently represented as complete."
+  },
+  "config_sha256": "e3891a87978d2845c1d80cde2ee25ebbe90e8c6e409c4ac78b91c084b335dcb9",
+  "code_sha256": "b104d63002668f8c1cebeb82e459fc92bd4a0374a46f4f29e2a9544af139d44b",
+  "sources": {
+    "diabetes": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+    "heart": "21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c"
+  },
+  "pima_sha256": "9f4d475c57cbdfc9dcf2d789598de0f3a68e745bcd1763d0ebad4c98c4c5367d",
+  "versions": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.9.1",
+    "imbalanced-learn": "0.14.2",
+    "smote-variants": "1.0.1",
+    "xgboost": "2.1.4",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10"
+  }
+}

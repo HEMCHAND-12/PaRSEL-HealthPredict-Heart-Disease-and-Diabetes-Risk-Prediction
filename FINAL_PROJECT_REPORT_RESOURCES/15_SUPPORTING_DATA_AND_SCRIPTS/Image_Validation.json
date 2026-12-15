@@ -1,0 +1,442 @@
+[
+  {
+    "file": "04_SYSTEM_DESIGN_AND_ARCHITECTURE/Activity_Diagram.png",
+    "width": 2385,
+    "height": 1960,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "04_SYSTEM_DESIGN_AND_ARCHITECTURE/Algorithm_Flowchart.png",
+    "width": 2385,
+    "height": 1960,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "04_SYSTEM_DESIGN_AND_ARCHITECTURE/Class_Diagram.png",
+    "width": 2385,
+    "height": 1960,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "04_SYSTEM_DESIGN_AND_ARCHITECTURE/Complete_Project_Workflow.png",
+    "width": 2385,
+    "height": 1960,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "04_SYSTEM_DESIGN_AND_ARCHITECTURE/Component_Diagram.png",
+    "width": 2385,
+    "height": 1960,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "04_SYSTEM_DESIGN_AND_ARCHITECTURE/Data_Flow_Diagram_Level_0.png",
+    "width": 2385,
+    "height": 1960,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "04_SYSTEM_DESIGN_AND_ARCHITECTURE/Data_Flow_Diagram_Level_1.png",
+    "width": 2385,
+    "height": 1960,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "04_SYSTEM_DESIGN_AND_ARCHITECTURE/Data_Flow_Diagram_Level_2.png",
+    "width": 2385,
+    "height": 1960,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "04_SYSTEM_DESIGN_AND_ARCHITECTURE/Deployment_Diagram.png",
+    "width": 2385,
+    "height": 1960,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "04_SYSTEM_DESIGN_AND_ARCHITECTURE/Model_Architecture.png",
+    "width": 2385,
+    "height": 1960,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "04_SYSTEM_DESIGN_AND_ARCHITECTURE/Proposed_System_Architecture.png",
+    "width": 2385,
+    "height": 1960,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "04_SYSTEM_DESIGN_AND_ARCHITECTURE/Sequence_Diagram.png",
+    "width": 2385,
+    "height": 1960,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "04_SYSTEM_DESIGN_AND_ARCHITECTURE/System_Architecture.png",
+    "width": 2385,
+    "height": 1960,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "04_SYSTEM_DESIGN_AND_ARCHITECTURE/System_Block_Diagram.png",
+    "width": 2385,
+    "height": 1960,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "04_SYSTEM_DESIGN_AND_ARCHITECTURE/Use_Case_Diagram.png",
+    "width": 2385,
+    "height": 1960,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "05_DATASET_AND_PREPROCESSING/Class_Distribution.png",
+    "width": 2375,
+    "height": 1081,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "05_DATASET_AND_PREPROCESSING/Data_Before_and_After_Preprocessing.png",
+    "width": 2375,
+    "height": 1140,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "05_DATASET_AND_PREPROCESSING/Data_Preprocessing_Pipeline.png",
+    "width": 2385,
+    "height": 1960,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "05_DATASET_AND_PREPROCESSING/Dataset_Distribution.png",
+    "width": 2081,
+    "height": 1373,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "05_DATASET_AND_PREPROCESSING/Feature_Correlation_Heatmap.png",
+    "width": 2199,
+    "height": 2153,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "05_DATASET_AND_PREPROCESSING/Feature_Distribution.png",
+    "width": 2509,
+    "height": 1760,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "05_DATASET_AND_PREPROCESSING/Missing_Values_Analysis.png",
+    "width": 2553,
+    "height": 1350,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "05_DATASET_AND_PREPROCESSING/Training_Testing_Split.png",
+    "width": 2345,
+    "height": 1275,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "07_PERFORMANCE_AND_EVALUATION/Class_Wise_Performance.png",
+    "width": 2307,
+    "height": 1275,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "07_PERFORMANCE_AND_EVALUATION/Confusion_Matrix.png",
+    "width": 1340,
+    "height": 1275,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "07_PERFORMANCE_AND_EVALUATION/Correct_vs_Incorrect_Predictions.png",
+    "width": 2400,
+    "height": 1275,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "07_PERFORMANCE_AND_EVALUATION/Diabetes_Confusion_Matrix.png",
+    "width": 1367,
+    "height": 1275,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "07_PERFORMANCE_AND_EVALUATION/Diabetes_Normalized_Confusion_Matrix.png",
+    "width": 1385,
+    "height": 1275,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "07_PERFORMANCE_AND_EVALUATION/Execution_Time_Analysis.png",
+    "width": 2691,
+    "height": 1004,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "07_PERFORMANCE_AND_EVALUATION/Meta_Learner_Training_Loss.png",
+    "width": 1869,
+    "height": 1275,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "07_PERFORMANCE_AND_EVALUATION/Normalized_Confusion_Matrix.png",
+    "width": 1438,
+    "height": 1275,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "07_PERFORMANCE_AND_EVALUATION/Precision_Recall_Curve.png",
+    "width": 1875,
+    "height": 1275,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "07_PERFORMANCE_AND_EVALUATION/Precision_Recall_F1Score.png",
+    "width": 2074,
+    "height": 1217,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "07_PERFORMANCE_AND_EVALUATION/Prediction_Distribution.png",
+    "width": 2376,
+    "height": 1140,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "07_PERFORMANCE_AND_EVALUATION/ROC_Curve.png",
+    "width": 1875,
+    "height": 1275,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "08_COMPARATIVE_ANALYSIS/System_Capabilities_Comparison.png",
+    "width": 2385,
+    "height": 1146,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "09_PROJECT_SCREENSHOTS_AND_OUTPUTS/Application_Home_Page.png",
+    "width": 2880,
+    "height": 2400,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "09_PROJECT_SCREENSHOTS_AND_OUTPUTS/Input_Interface.png",
+    "width": 2880,
+    "height": 2400,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "09_PROJECT_SCREENSHOTS_AND_OUTPUTS/Prediction_Output_01.png",
+    "width": 2880,
+    "height": 2400,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "09_PROJECT_SCREENSHOTS_AND_OUTPUTS/Prediction_Output_02.png",
+    "width": 2880,
+    "height": 2400,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "09_PROJECT_SCREENSHOTS_AND_OUTPUTS/Prediction_Output_03.png",
+    "width": 2880,
+    "height": 2400,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "09_PROJECT_SCREENSHOTS_AND_OUTPUTS/Sample_Test_Cases.png",
+    "width": 2880,
+    "height": 2400,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "10_RESULTS_AND_DISCUSSION/Project_Summary_Infographic.png",
+    "width": 2152,
+    "height": 1689,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  },
+  {
+    "file": "10_RESULTS_AND_DISCUSSION/Results_Dashboard.png",
+    "width": 2152,
+    "height": 1689,
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "valid": true
+  }
+]

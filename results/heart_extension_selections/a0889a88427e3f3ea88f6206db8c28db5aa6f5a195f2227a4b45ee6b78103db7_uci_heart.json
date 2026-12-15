@@ -1,0 +1,20 @@
+{
+  "search_key": "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7",
+  "track": "uci_heart",
+  "candidate": {
+    "id": "logistic_reference",
+    "model": "LogisticRegression",
+    "parameters": {
+      "C": 1.0
+    }
+  },
+  "selection_cv_mean": 0.7920792079207922,
+  "cv_run_keys": [
+    "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:uci_heart:training_cv:full_development:logistic_reference:fold0",
+    "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:uci_heart:training_cv:full_development:logistic_reference:fold1",
+    "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:uci_heart:training_cv:full_development:logistic_reference:fold2"
+  ],
+  "external_results_consulted": false,
+  "selection_metric": "training CV accuracy",
+  "threshold": 0.5
+}

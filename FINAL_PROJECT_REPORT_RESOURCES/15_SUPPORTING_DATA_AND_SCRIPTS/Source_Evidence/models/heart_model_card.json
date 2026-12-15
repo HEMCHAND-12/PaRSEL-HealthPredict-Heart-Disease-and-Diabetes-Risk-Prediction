@@ -1,0 +1,148 @@
+{
+  "source_file": "data/cardio_train.csv",
+  "source_last_changed_commit": "3e1631ce968eac591aa14b9018066d837c0fc062",
+  "source_sha256": "21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c",
+  "variant": "heart_cardio",
+  "model": "LogitBoost_surrogate",
+  "training_settings": {
+    "model_parameters": {
+      "learning_rate": 0.1323705789444759,
+      "n_estimators": 400,
+      "max_leaf_nodes": 127,
+      "min_samples_leaf": 4,
+      "max_depth": 5,
+      "random_state": 42
+    },
+    "cross_validation": "3-fold stratified CV on a subset of the training split only",
+    "rfe_features_selected": 8,
+    "class_resampling": "skipped; training class-count gap is <= 1%",
+    "calibrator": null
+  },
+  "reducer": "RFE",
+  "sampler": "none; source classes are already balanced (35,021 vs 34,979)",
+  "selection": "Highest mean F1 among CV candidates whose validation and full-training fits completed within 600 seconds; see heart_experiments.csv",
+  "selection_fallbacks": [
+    {
+      "model": "XGBoost",
+      "reducer": "RFE",
+      "reason": "timeout: experiment exceeded 600 seconds; child process killed. The full-training RFE fit did not save a model and did not evaluate the test set."
+    },
+    {
+      "model": "XGBoost",
+      "reducer": "LDA",
+      "reason": "full training fit failed: timeout: experiment exceeded 600 seconds; child process killed"
+    },
+    {
+      "model": "XGBoost",
+      "reducer": "none",
+      "reason": "validation fit failed: timeout: experiment exceeded 600 seconds; child process killed"
+    },
+    {
+      "model": "PaRSEL",
+      "reducer": "RFE",
+      "reason": "validation fit failed: timeout: experiment exceeded 600 seconds; child process killed"
+    }
+  ],
+  "features": [
+    "age",
+    "gender",
+    "height",
+    "weight",
+    "ap_hi",
+    "ap_lo",
+    "cholesterol",
+    "gluc",
+    "smoke",
+    "alco",
+    "active"
+  ],
+  "input_encoding": "Age in years; fitted 1.5-IQR clipping and numeric/categorical encoding in HeartPreprocessor",
+  "probability_mapping": "Estimator predict_proba when available; otherwise sigmoid(decision_function). Scores are uncalibrated.",
+  "thresholds": {
+    "max_f1": 0.3697332228393231,
+    "recall_at_least_0.90": 0.25855945087053417
+  },
+  "threshold_validation": {
+    "method": "stratified 80/20 partition of training split",
+    "seed": 42,
+    "fit_rows": 44800,
+    "validation_rows": 11200,
+    "selection": "max F1 and highest validation threshold with recall >= 0.90",
+    "validation_max_f1": 0.7336551837001882,
+    "validation_screening_recall": 0.9001250670001787
+  },
+  "training_rows": 56000,
+  "training_class_counts": {
+    "0": 28017,
+    "1": 27983
+  },
+  "training_input_ranges": {
+    "age": [
+      29.730321697467488,
+      64.86516084873374
+    ],
+    "height": [
+      57.0,
+      250.0
+    ],
+    "weight": [
+      11.0,
+      200.0
+    ],
+    "ap_hi": [
+      -150.0,
+      16020.0
+    ],
+    "ap_lo": [
+      -70.0,
+      11000.0
+    ]
+  },
+  "training_input_categories": {
+    "gender": [
+      1,
+      2
+    ],
+    "cholesterol": [
+      1,
+      2,
+      3
+    ],
+    "gluc": [
+      1,
+      2,
+      3
+    ],
+    "smoke": [
+      0,
+      1
+    ],
+    "alco": [
+      0,
+      1
+    ],
+    "active": [
+      0,
+      1
+    ]
+  },
+  "split": "stratified 80/20, random_state=42",
+  "seed": 42,
+  "seeds": {
+    "split": 42,
+    "cv": 42,
+    "validation": 42,
+    "model": 42
+  },
+  "test_rows": 14000,
+  "versions": {
+    "python": "3.14.4",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1",
+    "imblearn": "0.14.2",
+    "xgboost": "2.1.4",
+    "joblib": "1.6.0"
+  },
+  "warning": "For educational use only, not a medical diagnosis. Trained on a public dataset."
+}

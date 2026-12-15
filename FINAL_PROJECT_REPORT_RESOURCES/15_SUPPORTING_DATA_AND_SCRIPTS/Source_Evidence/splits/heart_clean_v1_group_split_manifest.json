@@ -1,0 +1,11 @@
+{
+  "version": "clean_v1",
+  "seed": 42,
+  "ratio": "80/20 via StratifiedGroupKFold(n_splits=5)",
+  "source_sha256": "21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c",
+  "rules_sha256": "bafc8c1d87cd18f4b9d12e6c28d88239513f61b1df2273eb1649efaacbd091d1",
+  "raw_train_rows": 55999,
+  "raw_test_rows": 14001,
+  "clean_train_rows": 54820,
+  "clean_test_rows": 13741
+}

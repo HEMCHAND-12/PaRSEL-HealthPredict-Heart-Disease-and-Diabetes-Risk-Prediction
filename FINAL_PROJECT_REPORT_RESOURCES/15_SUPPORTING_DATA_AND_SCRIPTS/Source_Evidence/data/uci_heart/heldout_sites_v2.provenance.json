@@ -1,0 +1,40 @@
+{
+  "id": "uci_swiss_va_external_v2",
+  "retrieved_at": "2026-12-10T15:18:26+05:30",
+  "source_url": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+  "download_url": "https://archive.ics.uci.edu/static/public/45/heart%2Bdisease.zip",
+  "archive_sha256": "b17cd273da9ce1caa4710fce80227ea454d4dbf9fcbc8e6a9121672751563adc",
+  "license": "CC BY 4.0",
+  "doi": "10.24432/C52P4X",
+  "citation": "Janosi, Steinbrunn, Pfisterer & Detrano (1989), Heart Disease, UCI ML Repository",
+  "files": {
+    "processed.switzerland.data": {
+      "sha256": "834a405ccf5b66ab4056bb77794adc8df0b7125186454c0a1d002d33c6c3b314",
+      "rows": 123,
+      "role": "held-out hospital"
+    },
+    "processed.va.data": {
+      "sha256": "e7c93d8d0d2acdadfa4c5e8de768e2191e7f618b952e29623f1f0d5949ff6b8f",
+      "rows": 200,
+      "role": "held-out hospital"
+    }
+  },
+  "development": "Original Cleveland only; Hungary not used for fitting, selection or further scoring",
+  "selection_basis": "Remaining original UCI hospital cohorts, fixed before any model scores; assess both together",
+  "features": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "thal"
+  ],
+  "target": "num > 0; angiographic coronary disease",
+  "limits": "Historical clinical CAD cohorts with missing diagnostic measurements and unavailable patient IDs; distinct from app and paper Table 12"
+}

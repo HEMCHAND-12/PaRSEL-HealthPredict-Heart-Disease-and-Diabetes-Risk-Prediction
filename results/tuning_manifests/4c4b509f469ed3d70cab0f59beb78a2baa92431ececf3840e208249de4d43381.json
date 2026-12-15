@@ -1,0 +1,151 @@
+{
+  "run_key": "TUNED:heart:21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c:e22794052e7b0d57141637e96880a0871bb39351af13f8a53951d3038a0835d0",
+  "config": {
+    "schema_version": 1,
+    "id": "training_search_v1",
+    "seed": 42,
+    "outer_split_folds": 5,
+    "cv_folds": 3,
+    "stack_oof_folds": 3,
+    "selection_metric": "average_precision",
+    "tie_break": "candidate_order",
+    "threshold": 0.5,
+    "sampler": "ProWRAS_reimplementation",
+    "sampler_implementation": "re-implementation, not reference code",
+    "reducer": "LDA",
+    "candidates": [
+      {
+        "id": "pac_v1",
+        "model": "PAC",
+        "parameters": {
+          "C": 0.01,
+          "random_state": 42
+        }
+      },
+      {
+        "id": "ridge_v1",
+        "model": "Ridge",
+        "parameters": {
+          "alpha": 1.0,
+          "random_state": 42
+        }
+      },
+      {
+        "id": "sgd_v1",
+        "model": "SGD",
+        "parameters": {
+          "loss": "log_loss",
+          "alpha": 0.0001,
+          "random_state": 42
+        }
+      },
+      {
+        "id": "xgboost_v1",
+        "model": "XGBoost",
+        "parameters": {
+          "n_estimators": 40,
+          "max_depth": 3,
+          "n_jobs": 1,
+          "random_state": 42
+        }
+      },
+      {
+        "id": "xgboost_depth5",
+        "model": "XGBoost",
+        "parameters": {
+          "n_estimators": 40,
+          "max_depth": 5,
+          "n_jobs": 1,
+          "random_state": 42
+        }
+      },
+      {
+        "id": "logitboost_true_v1",
+        "model": "LogitBoost_true",
+        "parameters": {
+          "n_estimators": 50,
+          "learning_rate": 0.5,
+          "random_state": 42
+        }
+      },
+      {
+        "id": "stack_true_25",
+        "model": "PaRSEL",
+        "base_overrides": {
+          "PAC": {
+            "C": 0.01,
+            "random_state": 42
+          },
+          "Ridge": {
+            "alpha": 1.0,
+            "random_state": 42
+          },
+          "SGD": {
+            "loss": "log_loss",
+            "alpha": 0.0001,
+            "random_state": 42
+          },
+          "XGBoost": {
+            "n_estimators": 40,
+            "max_depth": 3,
+            "n_jobs": 1,
+            "random_state": 42
+          }
+        },
+        "meta": "LogitBoost_true",
+        "meta_parameters": {
+          "n_estimators": 25,
+          "learning_rate": 0.5,
+          "random_state": 42
+        }
+      },
+      {
+        "id": "stack_true_50",
+        "model": "PaRSEL",
+        "base_overrides": {
+          "PAC": {
+            "C": 0.01,
+            "random_state": 42
+          },
+          "Ridge": {
+            "alpha": 1.0,
+            "random_state": 42
+          },
+          "SGD": {
+            "loss": "log_loss",
+            "alpha": 0.0001,
+            "random_state": 42
+          },
+          "XGBoost": {
+            "n_estimators": 40,
+            "max_depth": 3,
+            "n_jobs": 1,
+            "random_state": 42
+          }
+        },
+        "meta": "LogitBoost_true",
+        "meta_parameters": {
+          "n_estimators": 50,
+          "learning_rate": 0.5,
+          "random_state": 42
+        }
+      }
+    ],
+    "budget": {
+      "candidates_per_track": 8,
+      "cv_fits_per_track": 24,
+      "final_test_fits_per_track": 1,
+      "standalone_timeout_seconds": 600,
+      "stack_timeout_seconds": 1800
+    }
+  },
+  "config_sha256": "e22794052e7b0d57141637e96880a0871bb39351af13f8a53951d3038a0835d0",
+  "source_sha256": "21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c",
+  "code_sha256": "4f03ce034240abf27dcb48a406cbc9e9e41090c50d788d9bf7b2ac667b2ddf12",
+  "versions": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.9.1",
+    "imbalanced-learn": "0.14.2",
+    "xgboost": "2.1.4"
+  }
+}

@@ -1,0 +1,46 @@
+2 options available.
+Deploy
+PaRSEL risk demo
+⚠️
+
+For educational use only, not a medical diagnosis. Trained on a public dataset.
+
+Model
+
+Enter the eight model inputs
+
+Gender
+
+Age
+
+Hypertension
+
+Heart disease
+
+Smoking history
+
+BMI
+
+HbA1c level
+
+Blood glucose level
+
+Decision threshold
+
+Default: validation max-F1
+
+Screening: validation recall ≥ 0.90
+
+Frozen threshold: 0.586495
+
+Estimate
+
+Estimated diabetes-risk probability
+
+0.1%
+
+Chosen threshold: 0.586495
+
+Predicted class: 0
+
+The probability score is uncalibrated and is not a clinical assessment.

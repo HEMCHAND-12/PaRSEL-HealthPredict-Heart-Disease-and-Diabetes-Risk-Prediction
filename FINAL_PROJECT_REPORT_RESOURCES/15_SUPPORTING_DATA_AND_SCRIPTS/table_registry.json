@@ -1,0 +1,211 @@
+[
+  {
+    "number": "Table 1",
+    "title": "Module Inventory",
+    "filename": "15_SUPPORTING_DATA_AND_SCRIPTS/Module_Inventory.csv",
+    "chapter": 6,
+    "purpose": "AST inspection of every project script; copied source is in Source_Evidence/scripts.",
+    "explanation": "AST inspection of every project script; copied source is in Source_Evidence/scripts.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "AST inspection of every project script; copied source is in Source_Evidence/scripts.",
+    "caption": "Module Inventory. AST inspection of every project script; copied source is in Source_Evidence/scripts."
+  },
+  {
+    "number": "Table 2",
+    "title": "Result Ledger Inventory",
+    "filename": "15_SUPPORTING_DATA_AND_SCRIPTS/Result_Ledger_Inventory.csv",
+    "chapter": 6,
+    "purpose": "Every top-level result CSV was parsed; ledgers contain heterogeneous experiments and must not be pooled.",
+    "explanation": "Every top-level result CSV was parsed; ledgers contain heterogeneous experiments and must not be pooled.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "Every top-level result CSV was parsed; ledgers contain heterogeneous experiments and must not be pooled.",
+    "caption": "Result Ledger Inventory. Every top-level result CSV was parsed; ledgers contain heterogeneous experiments and must not be pooled."
+  },
+  {
+    "number": "Table 3",
+    "title": "Dataset Statistics",
+    "filename": "05_DATASET_AND_PREPROCESSING/Dataset_Statistics.csv",
+    "chapter": 5,
+    "purpose": "Calculated directly from data/*.csv and the four original UCI processed files; UCI num > 0 is the binary target.",
+    "explanation": "Calculated directly from data/*.csv and the four original UCI processed files; UCI num > 0 is the binary target.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "Calculated directly from data/*.csv and the four original UCI processed files; UCI num > 0 is the binary target.",
+    "caption": "Dataset Statistics. Calculated directly from data/*.csv and the four original UCI processed files; UCI num > 0 is the binary target."
+  },
+  {
+    "number": "Table 4",
+    "title": "Dataset Attributes",
+    "filename": "05_DATASET_AND_PREPROCESSING/Dataset_Attributes.csv",
+    "chapter": 5,
+    "purpose": "Raw observed schemas; a candidate predictor is not necessarily used by every experiment.",
+    "explanation": "Raw observed schemas; a candidate predictor is not necessarily used by every experiment.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "Raw observed schemas; a candidate predictor is not necessarily used by every experiment.",
+    "caption": "Dataset Attributes. Raw observed schemas; a candidate predictor is not necessarily used by every experiment."
+  },
+  {
+    "number": "Table 5",
+    "title": "Performance Metrics",
+    "filename": "07_PERFORMANCE_AND_EVALUATION/Performance_Metrics.csv",
+    "chapter": 7,
+    "purpose": "Metrics are proportions in [0,1]. Current heart card and legacy heart predictions describe different artifacts and partitions.",
+    "explanation": "Metrics are proportions in [0,1]. Current heart card and legacy heart predictions describe different artifacts and partitions.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "Metrics are proportions in [0,1]. Current heart card and legacy heart predictions describe different artifacts and partitions.",
+    "caption": "Performance Metrics. Metrics are proportions in [0,1]. Current heart card and legacy heart predictions describe different artifacts and partitions."
+  },
+  {
+    "number": "Table 6",
+    "title": "Classification Report",
+    "filename": "07_PERFORMANCE_AND_EVALUATION/Classification_Report.csv",
+    "chapter": 7,
+    "purpose": "Recomputed from saved labels and probabilities at the corresponding frozen default thresholds; no current-heart confusion matrix is inferred.",
+    "explanation": "Recomputed from saved labels and probabilities at the corresponding frozen default thresholds; no current-heart confusion matrix is inferred.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "Recomputed from saved labels and probabilities at the corresponding frozen default thresholds; no current-heart confusion matrix is inferred.",
+    "caption": "Classification Report. Recomputed from saved labels and probabilities at the corresponding frozen default thresholds; no current-heart confusion matrix is inferred."
+  },
+  {
+    "number": "Table 7",
+    "title": "Existing vs Proposed System",
+    "filename": "02_LITERATURE_SURVEY/Existing_vs_Proposed_System.csv",
+    "chapter": 6,
+    "purpose": "Institutional abstract plus inspected implementation; unavailable paper details are explicitly marked.",
+    "explanation": "Institutional abstract plus inspected implementation; unavailable paper details are explicitly marked.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "Institutional abstract plus inspected implementation; unavailable paper details are explicitly marked.",
+    "caption": "Existing vs Proposed System. Institutional abstract plus inspected implementation; unavailable paper details are explicitly marked."
+  },
+  {
+    "number": "Table 8",
+    "title": "Methodology Comparison",
+    "filename": "08_COMPARATIVE_ANALYSIS/Methodology_Comparison.csv",
+    "chapter": 7,
+    "purpose": "Method and experimental-scope comparison; source is the verified paper record and copied project modules.",
+    "explanation": "Method and experimental-scope comparison; source is the verified paper record and copied project modules.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "Method and experimental-scope comparison; source is the verified paper record and copied project modules.",
+    "caption": "Methodology Comparison. Method and experimental-scope comparison; source is the verified paper record and copied project modules."
+  },
+  {
+    "number": "Table 9",
+    "title": "Feature Comparison",
+    "filename": "08_COMPARATIVE_ANALYSIS/Feature_Comparison.csv",
+    "chapter": 7,
+    "purpose": "Capability evidence; not established does not mean absent in the original paper.",
+    "explanation": "Capability evidence; not established does not mean absent in the original paper.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "Capability evidence; not established does not mean absent in the original paper.",
+    "caption": "Feature Comparison. Capability evidence; not established does not mean absent in the original paper."
+  },
+  {
+    "number": "Table 10",
+    "title": "Hardware Requirements",
+    "filename": "12_REPORT_READY_TABLES/Hardware_Requirements.csv",
+    "chapter": 6,
+    "purpose": "Derived requirements and explicit unknowns; not a minimum-hardware benchmark.",
+    "explanation": "Derived requirements and explicit unknowns; not a minimum-hardware benchmark.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "Derived requirements and explicit unknowns; not a minimum-hardware benchmark.",
+    "caption": "Hardware Requirements. Derived requirements and explicit unknowns; not a minimum-hardware benchmark."
+  },
+  {
+    "number": "Table 11",
+    "title": "Software Requirements",
+    "filename": "12_REPORT_READY_TABLES/Software_Requirements.csv",
+    "chapter": 6,
+    "purpose": "Declared requirements and model-card environment.",
+    "explanation": "Declared requirements and model-card environment.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "Declared requirements and model-card environment.",
+    "caption": "Software Requirements. Declared requirements and model-card environment."
+  },
+  {
+    "number": "Table 12",
+    "title": "Dataset Attributes",
+    "filename": "12_REPORT_READY_TABLES/Dataset_Attributes.csv",
+    "chapter": 6,
+    "purpose": "Calculated raw dataset schema; see dataset analysis.",
+    "explanation": "Calculated raw dataset schema; see dataset analysis.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "Calculated raw dataset schema; see dataset analysis.",
+    "caption": "Dataset Attributes. Calculated raw dataset schema; see dataset analysis."
+  },
+  {
+    "number": "Table 13",
+    "title": "Dataset Statistics",
+    "filename": "12_REPORT_READY_TABLES/Dataset_Statistics.csv",
+    "chapter": 6,
+    "purpose": "Direct counts from all available original datasets.",
+    "explanation": "Direct counts from all available original datasets.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "Direct counts from all available original datasets.",
+    "caption": "Dataset Statistics. Direct counts from all available original datasets."
+  },
+  {
+    "number": "Table 14",
+    "title": "Technologies Used",
+    "filename": "12_REPORT_READY_TABLES/Technologies_Used.csv",
+    "chapter": 6,
+    "purpose": "Source-code imports and runtime responsibilities.",
+    "explanation": "Source-code imports and runtime responsibilities.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "Source-code imports and runtime responsibilities.",
+    "caption": "Technologies Used. Source-code imports and runtime responsibilities."
+  },
+  {
+    "number": "Table 15",
+    "title": "Algorithms Used",
+    "filename": "12_REPORT_READY_TABLES/Algorithms_Used.csv",
+    "chapter": 6,
+    "purpose": "Configured algorithms by actual model role.",
+    "explanation": "Configured algorithms by actual model role.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "Configured algorithms by actual model role.",
+    "caption": "Algorithms Used. Configured algorithms by actual model role."
+  },
+  {
+    "number": "Table 16",
+    "title": "Existing vs Proposed System",
+    "filename": "12_REPORT_READY_TABLES/Existing_vs_Proposed_System.csv",
+    "chapter": 6,
+    "purpose": "Verified reference design versus inspected software.",
+    "explanation": "Verified reference design versus inspected software.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "Verified reference design versus inspected software.",
+    "caption": "Existing vs Proposed System. Verified reference design versus inspected software."
+  },
+  {
+    "number": "Table 17",
+    "title": "Module Descriptions",
+    "filename": "12_REPORT_READY_TABLES/Module_Descriptions.csv",
+    "chapter": 6,
+    "purpose": "AST inventory and module docstrings.",
+    "explanation": "AST inventory and module docstrings.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "AST inventory and module docstrings.",
+    "caption": "Module Descriptions. AST inventory and module docstrings."
+  },
+  {
+    "number": "Table 18",
+    "title": "Performance Metrics",
+    "filename": "12_REPORT_READY_TABLES/Performance_Metrics.csv",
+    "chapter": 6,
+    "purpose": "Frozen-scope metrics; proportions are not percentages.",
+    "explanation": "Frozen-scope metrics; proportions are not percentages.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "Frozen-scope metrics; proportions are not percentages.",
+    "caption": "Performance Metrics. Frozen-scope metrics; proportions are not percentages."
+  },
+  {
+    "number": "Table 19",
+    "title": "Project Achievements",
+    "filename": "12_REPORT_READY_TABLES/Project_Achievements.csv",
+    "chapter": 6,
+    "purpose": "Implementation claims supported by named files.",
+    "explanation": "Implementation claims supported by named files.",
+    "interpretation": "Values apply only to the stated source and scope.",
+    "source": "Implementation claims supported by named files.",
+    "caption": "Project Achievements. Implementation claims supported by named files."
+  }
+]

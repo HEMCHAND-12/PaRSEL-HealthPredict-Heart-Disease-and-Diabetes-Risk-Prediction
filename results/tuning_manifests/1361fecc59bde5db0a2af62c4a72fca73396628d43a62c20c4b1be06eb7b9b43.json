@@ -1,0 +1,544 @@
+{
+  "run_key": "TUNED:heart:21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c:1c46c56cc4ce89aae5e23c9c975fbb5c9945bed90f6060e3bf9d5b46472117fb",
+  "config": {
+    "schema_version": 1,
+    "id": "heart_paper_accuracy_v1",
+    "seed": 42,
+    "outer_split_folds": 5,
+    "cv_folds": 3,
+    "stack_oof_folds": 5,
+    "selection_metric": "accuracy",
+    "tie_break": "candidate_order",
+    "threshold": 0.5,
+    "sampler": "ProWRAS_reimplementation",
+    "sampler_implementation": "re-implementation, not reference code",
+    "reducer": "LDA",
+    "candidates": [
+      {
+        "id": "table2_stack_interpretation_lda",
+        "model": "PaRSEL",
+        "reducer": "LDA",
+        "base_overrides": {
+          "PAC": {
+            "C": 1.6063676259174505e-05,
+            "max_iter": 2000,
+            "random_state": 30
+          },
+          "Ridge": {
+            "alpha": 7.3,
+            "solver": "saga",
+            "random_state": 42
+          },
+          "SGD": {
+            "alpha": 0.000745,
+            "loss": "perceptron",
+            "penalty": "l2",
+            "max_iter": 3000,
+            "random_state": 42
+          },
+          "XGBoost": {
+            "learning_rate": 0.05820509320520235,
+            "n_estimators": 57,
+            "max_depth": 7,
+            "subsample": 0.5343885211152184,
+            "colsample_bytree": 0.730893825622149,
+            "random_state": 42,
+            "n_jobs": 4,
+            "tree_method": "hist",
+            "eval_metric": "logloss"
+          }
+        },
+        "meta": "LogitBoost_true",
+        "meta_parameters": {
+          "n_estimators": 51,
+          "learning_rate": 0.01,
+          "max_depth": 10,
+          "random_state": 42
+        }
+      },
+      {
+        "id": "table2_stack_interpretation_rfe",
+        "model": "PaRSEL",
+        "reducer": "RFE",
+        "base_overrides": {
+          "PAC": {
+            "C": 1.6063676259174505e-05,
+            "max_iter": 2000,
+            "random_state": 30
+          },
+          "Ridge": {
+            "alpha": 7.3,
+            "solver": "saga",
+            "random_state": 42
+          },
+          "SGD": {
+            "alpha": 0.000745,
+            "loss": "perceptron",
+            "penalty": "l2",
+            "max_iter": 3000,
+            "random_state": 42
+          },
+          "XGBoost": {
+            "learning_rate": 0.05820509320520235,
+            "n_estimators": 57,
+            "max_depth": 7,
+            "subsample": 0.5343885211152184,
+            "colsample_bytree": 0.730893825622149,
+            "random_state": 42,
+            "n_jobs": 4,
+            "tree_method": "hist",
+            "eval_metric": "logloss"
+          }
+        },
+        "meta": "LogitBoost_true",
+        "meta_parameters": {
+          "n_estimators": 51,
+          "learning_rate": 0.01,
+          "max_depth": 10,
+          "random_state": 42
+        }
+      },
+      {
+        "id": "canonical_true_lda",
+        "model": "PaRSEL",
+        "reducer": "LDA",
+        "base_overrides": {
+          "PAC": {
+            "C": 1.6063676259174505e-05,
+            "max_iter": 2000,
+            "random_state": 30
+          },
+          "Ridge": {
+            "alpha": 7.3,
+            "solver": "saga",
+            "random_state": 42
+          },
+          "SGD": {
+            "alpha": 0.000745,
+            "loss": "perceptron",
+            "penalty": "l2",
+            "max_iter": 3000,
+            "random_state": 42
+          },
+          "XGBoost": {
+            "learning_rate": 0.05820509320520235,
+            "n_estimators": 57,
+            "max_depth": 7,
+            "subsample": 0.5343885211152184,
+            "colsample_bytree": 0.730893825622149,
+            "random_state": 42,
+            "n_jobs": 4,
+            "tree_method": "hist",
+            "eval_metric": "logloss"
+          }
+        },
+        "meta": "LogitBoost_true",
+        "meta_parameters": {
+          "n_estimators": 50,
+          "learning_rate": 1.0,
+          "max_depth": 1,
+          "random_state": 42
+        }
+      },
+      {
+        "id": "canonical_true_rfe",
+        "model": "PaRSEL",
+        "reducer": "RFE",
+        "base_overrides": {
+          "PAC": {
+            "C": 1.6063676259174505e-05,
+            "max_iter": 2000,
+            "random_state": 30
+          },
+          "Ridge": {
+            "alpha": 7.3,
+            "solver": "saga",
+            "random_state": 42
+          },
+          "SGD": {
+            "alpha": 0.000745,
+            "loss": "perceptron",
+            "penalty": "l2",
+            "max_iter": 3000,
+            "random_state": 42
+          },
+          "XGBoost": {
+            "learning_rate": 0.05820509320520235,
+            "n_estimators": 57,
+            "max_depth": 7,
+            "subsample": 0.5343885211152184,
+            "colsample_bytree": 0.730893825622149,
+            "random_state": 42,
+            "n_jobs": 4,
+            "tree_method": "hist",
+            "eval_metric": "logloss"
+          }
+        },
+        "meta": "LogitBoost_true",
+        "meta_parameters": {
+          "n_estimators": 50,
+          "learning_rate": 1.0,
+          "max_depth": 1,
+          "random_state": 42
+        }
+      },
+      {
+        "id": "paper_ranges_draw_01",
+        "model": "PaRSEL",
+        "reducer": "LDA",
+        "base_overrides": {
+          "PAC": {
+            "C": 84327.99896378648,
+            "max_iter": 1000,
+            "random_state": 42
+          },
+          "Ridge": {
+            "alpha": 2.50007058100497,
+            "solver": "saga",
+            "random_state": 42
+          },
+          "SGD": {
+            "alpha": 0.15377106867693907,
+            "loss": "perceptron",
+            "penalty": "elasticnet",
+            "max_iter": 1000,
+            "random_state": 42
+          },
+          "XGBoost": {
+            "learning_rate": 0.18378632407265508,
+            "n_estimators": 163,
+            "max_depth": 2,
+            "subsample": 0.5160500430884474,
+            "colsample_bytree": 0.5519183972537749,
+            "random_state": 42,
+            "n_jobs": 4,
+            "tree_method": "hist",
+            "eval_metric": "logloss"
+          }
+        },
+        "meta": "LogitBoost_true",
+        "meta_parameters": {
+          "n_estimators": 62,
+          "learning_rate": 0.1,
+          "max_depth": 7,
+          "random_state": 42
+        }
+      },
+      {
+        "id": "paper_ranges_draw_02",
+        "model": "PaRSEL",
+        "reducer": "LDA",
+        "base_overrides": {
+          "PAC": {
+            "C": 0.0010614839856267397,
+            "max_iter": 1000,
+            "random_state": 42
+          },
+          "Ridge": {
+            "alpha": 8.065717573624271,
+            "solver": "saga",
+            "random_state": 42
+          },
+          "SGD": {
+            "alpha": 0.22278628364168476,
+            "loss": "modified_huber",
+            "penalty": "l2",
+            "max_iter": 2000,
+            "random_state": 42
+          },
+          "XGBoost": {
+            "learning_rate": 0.13844979649664765,
+            "n_estimators": 57,
+            "max_depth": 18,
+            "subsample": 0.6913885705725158,
+            "colsample_bytree": 0.9341769300531774,
+            "random_state": 42,
+            "n_jobs": 4,
+            "tree_method": "hist",
+            "eval_metric": "logloss"
+          }
+        },
+        "meta": "LogitBoost_true",
+        "meta_parameters": {
+          "n_estimators": 55,
+          "learning_rate": 0.1,
+          "max_depth": 10,
+          "random_state": 42
+        }
+      },
+      {
+        "id": "paper_ranges_draw_03",
+        "model": "PaRSEL",
+        "reducer": "LDA",
+        "base_overrides": {
+          "PAC": {
+            "C": 872.8404513216187,
+            "max_iter": 4000,
+            "random_state": 42
+          },
+          "Ridge": {
+            "alpha": 2.8595233638422055,
+            "solver": "saga",
+            "random_state": 42
+          },
+          "SGD": {
+            "alpha": 0.2840816550034869,
+            "loss": "squared_hinge",
+            "penalty": "l1",
+            "max_iter": 5000,
+            "random_state": 42
+          },
+          "XGBoost": {
+            "learning_rate": 0.15485263285339232,
+            "n_estimators": 50,
+            "max_depth": 16,
+            "subsample": 0.779886571808871,
+            "colsample_bytree": 0.5386548840072292,
+            "random_state": 42,
+            "n_jobs": 4,
+            "tree_method": "hist",
+            "eval_metric": "logloss"
+          }
+        },
+        "meta": "LogitBoost_true",
+        "meta_parameters": {
+          "n_estimators": 150,
+          "learning_rate": 0.01,
+          "max_depth": 9,
+          "random_state": 42
+        }
+      },
+      {
+        "id": "paper_ranges_draw_04",
+        "model": "PaRSEL",
+        "reducer": "LDA",
+        "base_overrides": {
+          "PAC": {
+            "C": 0.0028173851683557546,
+            "max_iter": 5000,
+            "random_state": 42
+          },
+          "Ridge": {
+            "alpha": 7.581696219884717,
+            "solver": "saga",
+            "random_state": 42
+          },
+          "SGD": {
+            "alpha": 0.5849439489247285,
+            "loss": "hinge",
+            "penalty": "l1",
+            "max_iter": 2000,
+            "random_state": 42
+          },
+          "XGBoost": {
+            "learning_rate": 0.052225401867884845,
+            "n_estimators": 58,
+            "max_depth": 10,
+            "subsample": 0.6393778927218603,
+            "colsample_bytree": 0.737605077461564,
+            "random_state": 42,
+            "n_jobs": 4,
+            "tree_method": "hist",
+            "eval_metric": "logloss"
+          }
+        },
+        "meta": "LogitBoost_true",
+        "meta_parameters": {
+          "n_estimators": 71,
+          "learning_rate": 0.01,
+          "max_depth": 4,
+          "random_state": 42
+        }
+      },
+      {
+        "id": "paper_ranges_draw_05",
+        "model": "PaRSEL",
+        "reducer": "RFE",
+        "base_overrides": {
+          "PAC": {
+            "C": 2.260242175318529e-05,
+            "max_iter": 3000,
+            "random_state": 42
+          },
+          "Ridge": {
+            "alpha": 9.543278859930014,
+            "solver": "saga",
+            "random_state": 42
+          },
+          "SGD": {
+            "alpha": 0.0010187831325346975,
+            "loss": "squared_hinge",
+            "penalty": "elasticnet",
+            "max_iter": 1000,
+            "random_state": 42
+          },
+          "XGBoost": {
+            "learning_rate": 0.10289316201622874,
+            "n_estimators": 80,
+            "max_depth": 3,
+            "subsample": 0.5039294020201182,
+            "colsample_bytree": 0.7044415144586924,
+            "random_state": 42,
+            "n_jobs": 4,
+            "tree_method": "hist",
+            "eval_metric": "logloss"
+          }
+        },
+        "meta": "LogitBoost_true",
+        "meta_parameters": {
+          "n_estimators": 97,
+          "learning_rate": 0.001,
+          "max_depth": 10,
+          "random_state": 42
+        }
+      },
+      {
+        "id": "paper_ranges_draw_06",
+        "model": "PaRSEL",
+        "reducer": "RFE",
+        "base_overrides": {
+          "PAC": {
+            "C": 0.9789489126860134,
+            "max_iter": 2000,
+            "random_state": 42
+          },
+          "Ridge": {
+            "alpha": 2.274030144968683,
+            "solver": "saga",
+            "random_state": 42
+          },
+          "SGD": {
+            "alpha": 0.0005548533410732249,
+            "loss": "log_loss",
+            "penalty": "elasticnet",
+            "max_iter": 5000,
+            "random_state": 42
+          },
+          "XGBoost": {
+            "learning_rate": 0.16952576771242203,
+            "n_estimators": 161,
+            "max_depth": 1,
+            "subsample": 0.5468236789542842,
+            "colsample_bytree": 0.8448846826200465,
+            "random_state": 42,
+            "n_jobs": 4,
+            "tree_method": "hist",
+            "eval_metric": "logloss"
+          }
+        },
+        "meta": "LogitBoost_true",
+        "meta_parameters": {
+          "n_estimators": 131,
+          "learning_rate": 0.001,
+          "max_depth": 5,
+          "random_state": 42
+        }
+      },
+      {
+        "id": "paper_ranges_draw_07",
+        "model": "PaRSEL",
+        "reducer": "RFE",
+        "base_overrides": {
+          "PAC": {
+            "C": 18.3605720845418,
+            "max_iter": 4000,
+            "random_state": 42
+          },
+          "Ridge": {
+            "alpha": 7.359476363422639,
+            "solver": "saga",
+            "random_state": 42
+          },
+          "SGD": {
+            "alpha": 3.9473411119680664e-05,
+            "loss": "log_loss",
+            "penalty": "l2",
+            "max_iter": 1000,
+            "random_state": 42
+          },
+          "XGBoost": {
+            "learning_rate": 0.02555609744935145,
+            "n_estimators": 195,
+            "max_depth": 14,
+            "subsample": 0.7455709071197463,
+            "colsample_bytree": 0.6713372277574483,
+            "random_state": 42,
+            "n_jobs": 4,
+            "tree_method": "hist",
+            "eval_metric": "logloss"
+          }
+        },
+        "meta": "LogitBoost_true",
+        "meta_parameters": {
+          "n_estimators": 53,
+          "learning_rate": 0.1,
+          "max_depth": 4,
+          "random_state": 42
+        }
+      },
+      {
+        "id": "paper_ranges_draw_08",
+        "model": "PaRSEL",
+        "reducer": "RFE",
+        "base_overrides": {
+          "PAC": {
+            "C": 2.610908318445807e-05,
+            "max_iter": 2000,
+            "random_state": 42
+          },
+          "Ridge": {
+            "alpha": 3.9864870233504863,
+            "solver": "saga",
+            "random_state": 42
+          },
+          "SGD": {
+            "alpha": 0.6218209196577751,
+            "loss": "modified_huber",
+            "penalty": "l1",
+            "max_iter": 3000,
+            "random_state": 42
+          },
+          "XGBoost": {
+            "learning_rate": 0.02695284626243264,
+            "n_estimators": 143,
+            "max_depth": 3,
+            "subsample": 0.6872002169774996,
+            "colsample_bytree": 0.922584102755283,
+            "random_state": 42,
+            "n_jobs": 4,
+            "tree_method": "hist",
+            "eval_metric": "logloss"
+          }
+        },
+        "meta": "LogitBoost_true",
+        "meta_parameters": {
+          "n_estimators": 119,
+          "learning_rate": 0.1,
+          "max_depth": 10,
+          "random_state": 42
+        }
+      }
+    ],
+    "budget": {
+      "candidates_per_track": 12,
+      "cv_fits_per_track": 36,
+      "final_test_fits_per_track": 1,
+      "standalone_timeout_seconds": 600,
+      "stack_timeout_seconds": 1800
+    },
+    "sampling_policy": "exact_balance",
+    "source_note": "Noor et al., Table 2, PDF page 9. The Stack Model row lists n_estimator=51, learning_rate=0.01, max_depth=10 without specifying their estimator assignment. Applying these to the true LogitBoost meta-learner is an explicitly labelled interpretation, not verified author code.",
+    "objective_note": "Paper-aligned reproduction and legitimate accuracy optimisation on training CV. The reported 98% is not a guaranteed result, stopping criterion or source of model selection. No repeat test evaluations to chase it.",
+    "dataset_note": "Uses tracked 70,000-row cardiovascular source; the exact 50,000-row Kaggle source described for paper Table 12 has not been identified.",
+    "candidate_space_note": "Four PaRSEL base models remain PAC/Ridge/SGD/XGBoost. Candidate 1-2 interpret Table 2 stack selected values; 3-4 use canonical true LogitBoost defaults. Eight fixed random draws stay within the Table 2 base-model ranges. LDA/RFE choice is made only through training CV. Exact training balance applies the labelled ProWRAS re-implementation even for small nonzero deficits."
+  },
+  "config_sha256": "1c46c56cc4ce89aae5e23c9c975fbb5c9945bed90f6060e3bf9d5b46472117fb",
+  "source_sha256": "21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c",
+  "code_sha256": "4f03ce034240abf27dcb48a406cbc9e9e41090c50d788d9bf7b2ac667b2ddf12",
+  "versions": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.9.1",
+    "imbalanced-learn": "0.14.2",
+    "xgboost": "2.1.4"
+  }
+}

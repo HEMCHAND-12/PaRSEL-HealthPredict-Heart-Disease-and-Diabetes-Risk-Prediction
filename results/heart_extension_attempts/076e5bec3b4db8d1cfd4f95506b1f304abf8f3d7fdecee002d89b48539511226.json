@@ -1,0 +1,17 @@
+{
+  "run_key": "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:cardio_training:training_cv:full_development:logistic_reference:fold0",
+  "search_key": "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7",
+  "track": "cardio_training",
+  "phase": "training_cv",
+  "scope": "full_development",
+  "candidate": "logistic_reference",
+  "fold": 0,
+  "status": "started",
+  "error": "",
+  "config_sha256": "a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7",
+  "code_sha256": "0083bb2cce03e9516f9f8ce058aace4858eb6816b73964c9d3ca7a12bc55be4c",
+  "selection_metric": "accuracy",
+  "threshold": 0.5,
+  "timeout_seconds": 600,
+  "timestamp": "2026-12-10T14:54:10+05:30"
+}

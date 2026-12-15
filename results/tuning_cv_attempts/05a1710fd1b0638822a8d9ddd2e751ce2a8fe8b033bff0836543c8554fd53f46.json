@@ -1,0 +1,13 @@
+{
+  "run_key": "TUNED:heart:21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c:1c46c56cc4ce89aae5e23c9c975fbb5c9945bed90f6060e3bf9d5b46472117fb:cv:paper_ranges_draw_02:fold2:search_v1",
+  "identity": "TUNED:heart:21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c:1c46c56cc4ce89aae5e23c9c975fbb5c9945bed90f6060e3bf9d5b46472117fb:cv:paper_ranges_draw_02:fold2",
+  "track": "heart",
+  "config_sha256": "1c46c56cc4ce89aae5e23c9c975fbb5c9945bed90f6060e3bf9d5b46472117fb",
+  "source_sha256": "21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c",
+  "candidate": "paper_ranges_draw_02",
+  "fold": 2,
+  "seed": 42,
+  "timeout_seconds": 1800,
+  "status": "started",
+  "error": ""
+}

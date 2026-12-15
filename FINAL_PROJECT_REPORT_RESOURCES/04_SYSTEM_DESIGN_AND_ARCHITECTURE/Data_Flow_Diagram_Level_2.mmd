@@ -1,0 +1,12 @@
+flowchart TD
+  i["Encoded eleven-column DataFrame"]
+  p["Saved HeartPreprocessor.transform"]
+  r["Saved RFE.transform"]
+  b["Base model score vector"]
+  m["meta_.predict_proba"]
+  t["Score >= frozen threshold"]
+  i --> p
+  p --> r
+  r --> b
+  b --> m
+  m --> t

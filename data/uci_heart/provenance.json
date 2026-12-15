@@ -1,0 +1,45 @@
+{
+  "dataset_id": "uci_heart_cleveland_hungary_shared10_v1",
+  "retrieved_at": "2026-12-10T14:35:17+05:30",
+  "source_url": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+  "download_url": "https://archive.ics.uci.edu/static/public/45/heart%2Bdisease.zip",
+  "archive_sha256": "b17cd273da9ce1caa4710fce80227ea454d4dbf9fcbc8e6a9121672751563adc",
+  "doi": "10.24432/C52P4X",
+  "license": "CC BY 4.0",
+  "citation": "Janosi, Steinbrunn, Pfisterer & Detrano (1989), Heart Disease, UCI ML Repository",
+  "files": {
+    "processed.cleveland.data": {
+      "sha256": "a74b7efa387bc9d108d7d0115d831fe9b414b29ae7124f331b622b4efa0427c8",
+      "rows": 303,
+      "role": "development"
+    },
+    "processed.hungarian.data": {
+      "sha256": "d1ad108f785768cd3d7e82dc522e6f5a61eea93cccfb3a46ee8076f73fc3d796",
+      "rows": 294,
+      "role": "external"
+    }
+  },
+  "features": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak"
+  ],
+  "target": "num > 0 (angiographic coronary disease)",
+  "scope": "Separate clinical-feature extension; not Table 12 replication or validation of the cardio app",
+  "selection_basis": "Original institutional source, documented variables and separate hospital cohorts; chosen before model scores",
+  "excluded_predictors": {
+    "ca": "angiographic vessel measurement",
+    "thal": "specialised test not shared reliably across cohorts",
+    "slope": "restricted to a predefined ten-feature panel shared with the Hungarian source"
+  },
+  "split": "Cleveland development; Hungary external. Remove any exact shared-predictor duplicates from development only, without consulting external labels.",
+  "limitations": "Small historical clinical cohorts, missing measurements and hospital/domain shift. Patient IDs are unavailable; duplicate-predictor grouping cannot guarantee patient-level disjointness.",
+  "paper_table12_snapshot": "unverified: exact 50,000-row source and author code not located"
+}

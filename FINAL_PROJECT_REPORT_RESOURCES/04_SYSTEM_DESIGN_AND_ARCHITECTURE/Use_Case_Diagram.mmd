@@ -1,0 +1,12 @@
+flowchart TD
+  u["Demo user"]
+  s["Select heart or diabetes"]
+  i["Enter model inputs"]
+  t["Select available frozen threshold"]
+  p["Request estimate"]
+  o["Read score, class and warning"]
+  u --> s
+  u --> i
+  u --> t
+  u --> p
+  p --> o

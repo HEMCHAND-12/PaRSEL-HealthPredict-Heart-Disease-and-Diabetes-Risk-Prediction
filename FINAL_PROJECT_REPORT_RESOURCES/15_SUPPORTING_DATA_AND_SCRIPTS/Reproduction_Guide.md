@@ -1,0 +1,3 @@
+# Reproduction Guide
+
+From the original project root run `PYTHONDONTWRITEBYTECODE=1 .venv/bin/python FINAL_PROJECT_REPORT_RESOURCES/15_SUPPORTING_DATA_AND_SCRIPTS/generate_resources.py`. This needs the original data and saved models; these are intentionally not duplicated in the report package. Rendering uses installed matplotlib, pandas, scikit-learn, NumPy, joblib and python-docx. Source_Evidence retains the project implementation for inspection. Browser captures use the separate capture_application.py script and existing Google Chrome via Playwright, installed only in /tmp/report_browser_deps. No model fitting is required. Run finalize_resources.py after captures to refresh indices, checks and ZIP.

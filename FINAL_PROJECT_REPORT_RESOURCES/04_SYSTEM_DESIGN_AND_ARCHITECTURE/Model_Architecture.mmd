@@ -1,0 +1,12 @@
+flowchart TD
+  x["Eleven cardiovascular predictors"]
+  p["IQR clipping + scaling + one-hot encoding"]
+  r["Random-forest RFE"]
+  b["PAC / Ridge / SGD / XGBoost scores"]
+  l["True LogitBoost: 50 stumps"]
+  o["Score and fixed 0.50 decision"]
+  x --> p
+  p --> r
+  r --> b
+  b --> l
+  l --> o

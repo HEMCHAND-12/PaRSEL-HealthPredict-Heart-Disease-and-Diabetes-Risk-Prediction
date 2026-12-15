@@ -1,0 +1,20 @@
+{
+  "run_key": "TUNED:heart:21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c:1c46c56cc4ce89aae5e23c9c975fbb5c9945bed90f6060e3bf9d5b46472117fb:search_v1",
+  "identity": "TUNED:heart:21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c:1c46c56cc4ce89aae5e23c9c975fbb5c9945bed90f6060e3bf9d5b46472117fb",
+  "track": "heart",
+  "config_sha256": "1c46c56cc4ce89aae5e23c9c975fbb5c9945bed90f6060e3bf9d5b46472117fb",
+  "source_sha256": "21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c",
+  "selected_candidate": "canonical_true_rfe",
+  "model": "PaRSEL",
+  "sampler": "ProWRAS_reimplementation",
+  "sampler_implementation": "re-implementation, not reference code",
+  "reducer": "RFE",
+  "candidate_parameters": "{\"base_overrides\": {\"PAC\": {\"C\": 1.6063676259174505e-05, \"max_iter\": 2000, \"random_state\": 30}, \"Ridge\": {\"alpha\": 7.3, \"random_state\": 42, \"solver\": \"saga\"}, \"SGD\": {\"alpha\": 0.000745, \"loss\": \"perceptron\", \"max_iter\": 3000, \"penalty\": \"l2\", \"random_state\": 42}, \"XGBoost\": {\"colsample_bytree\": 0.730893825622149, \"eval_metric\": \"logloss\", \"learning_rate\": 0.05820509320520235, \"max_depth\": 7, \"n_estimators\": 57, \"n_jobs\": 4, \"random_state\": 42, \"subsample\": 0.5343885211152184, \"tree_method\": \"hist\"}}, \"id\": \"canonical_true_rfe\", \"meta\": \"LogitBoost_true\", \"meta_parameters\": {\"learning_rate\": 1.0, \"max_depth\": 1, \"n_estimators\": 50, \"random_state\": 42}, \"model\": \"PaRSEL\", \"reducer\": \"RFE\", \"sampling_policy\": \"exact_balance\"}",
+  "cv_mean": 0.7304415969994628,
+  "selection_metric": "accuracy",
+  "cv_run_keys": "[\"TUNED:heart:21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c:1c46c56cc4ce89aae5e23c9c975fbb5c9945bed90f6060e3bf9d5b46472117fb:cv:canonical_true_rfe:fold0:search_v1\", \"TUNED:heart:21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c:1c46c56cc4ce89aae5e23c9c975fbb5c9945bed90f6060e3bf9d5b46472117fb:cv:canonical_true_rfe:fold1:search_v1\", \"TUNED:heart:21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c:1c46c56cc4ce89aae5e23c9c975fbb5c9945bed90f6060e3bf9d5b46472117fb:cv:canonical_true_rfe:fold2:search_v1\"]",
+  "threshold": 0.5,
+  "timeout_seconds": 1800,
+  "status": "started",
+  "error": ""
+}

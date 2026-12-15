@@ -1,0 +1,7 @@
+# Limitations
+
+The returned scores are uncalibrated and are not medical diagnoses. Public dataset provenance is stronger for native Pima and UCI cohorts than for the two large app CSV snapshots. Cardiovascular raw records include implausible pressures and body measurements. Numeric gender labels in the cardio UI are inferred and not authenticated by an original codebook. Identical-predictor grouping reduces a leakage route but cannot establish patient-level independence without patient identifiers. Historical exploratory and intentionally leaky protocol results must not be presented as clean deployment estimates.
+
+The user’s approximate 76% figure is not the current selected heart configuration measurement: its saved card records approximately 73.30%. The legacy pipeline has a different threshold and partition, and the clinical UCI extension is another task. Neither 97% abstract accuracy nor a table-specific 98% claim establishes a controlled comparison with the available implementation. Dataset identity, label definition, feature panel, split unit, preprocessing order and model-selection procedure must match before a numerical improvement or degradation can be attributed to the algorithm.
+
+Evidence: copied app.py, scripts, model cards, configuration JSON and result ledgers under 15_SUPPORTING_DATA_AND_SCRIPTS/Source_Evidence and Evaluation_Source_Data. Original relative paths in prose refer to the inspected project; report figure and table links are package-relative.

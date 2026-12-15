@@ -1,0 +1,7 @@
+{
+  "version": "clean_v2",
+  "source_sha256": "21a705d23381b0dfd6a6416da701b490744f1fc3b47e9ff3db3968c420ffa10c",
+  "rules_sha256": "bafc8c1d87cd18f4b9d12e6c28d88239513f61b1df2273eb1649efaacbd091d1",
+  "split": "Reuses clean_v1 group-safe raw partition; no shared predictor tuples.",
+  "attempt_policy": "Attempt marker is appended before validation fitting. Existing marker blocks rerun."
+}

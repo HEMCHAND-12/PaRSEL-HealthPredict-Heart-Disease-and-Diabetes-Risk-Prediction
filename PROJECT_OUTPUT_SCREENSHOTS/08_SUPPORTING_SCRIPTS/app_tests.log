@@ -1,0 +1,8 @@
+............                                                             [100%]
+=============================== warnings summary ===============================
+tests/test_app.py::test_demo_score_matches_pipeline_on_saved_test_rows
+  /home/hemchand/Major project/.venv/lib/python3.14/site-packages/sklearn/utils/deprecation.py:71: FutureWarning: Class PassiveAggressiveClassifier is deprecated; this is deprecated in version 1.8 and will be removed in 1.10. Use `SGDClassifier(loss='hinge', penalty=None, learning_rate='pa1', eta0=1.0)` instead.
+    warnings.warn(msg, category=FutureWarning)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+12 passed, 1 warning in 5.45s

@@ -1,0 +1,12 @@
+{
+  "model_id": "diabetes_shared_features_v1",
+  "config_sha256": "4b9bf28f36a3e82bb02510453bd3b2d79de20e21c289bee315f48289c363ccb5",
+  "run_key": "EXTERNAL:diabetes_shared_features_v1:4b9bf28f36a3e82bb02510453bd3b2d79de20e21c289bee315f48289c363ccb5:f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b:9f4d475c57cbdfc9dcf2d789598de0f3a68e745bcd1763d0ebad4c98c4c5367d:completion_v2_20261209",
+  "features": [
+    "age",
+    "bmi",
+    "glucose"
+  ],
+  "threshold": 0.5,
+  "warning": "Pima glucose is two-hour OGTT plasma glucose; development blood_glucose_level has no verified equivalent test definition. This is a cross-measurement and population-shift experiment, not validation of the final eight-feature model."
+}

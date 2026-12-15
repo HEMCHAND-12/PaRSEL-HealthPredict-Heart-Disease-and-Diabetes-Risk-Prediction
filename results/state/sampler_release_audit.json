@@ -1,0 +1,1018 @@
+{
+  "timestamp_utc": "2026-12-03T08:21:11.797492+00:00",
+  "kind": "static source archive audit, not installation test",
+  "releases": [
+    {
+      "version": "0.1.0",
+      "filename": "smote_variants-0.1.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/40/dc/3c240133456ad824584391b6db1ae0216fefbb638cd2cecff86153a4fe1e/smote_variants-0.1.0-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "04522014249c56240834828ab2d9c0c300e9e78528f7567ce656fc3cb936d054",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/_smote_variants.py"
+        ]
+      }
+    },
+    {
+      "version": "0.1.1",
+      "filename": "smote_variants-0.1.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/4a/4b/1f6b1b9e170c13dba3c1b9953308b19ab79586781f9d0deb192158221128/smote_variants-0.1.1-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "08dc6825e969fde3832d0b5c5bfa63dd79e6845809cbc1631a3bded0d567a8e5",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/_smote_variants.py"
+        ]
+      }
+    },
+    {
+      "version": "0.1.10",
+      "filename": "smote_variants-0.1.10-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/5e/d0/c5880ba57399e6f873cf944f827d8dd8caa54d5efb7779be8cd83d198c93/smote_variants-0.1.10-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "bbba1dfb32ceecea4ffacf61977b01657e8b84f88614a46b99f6082f7a888d5a",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.1.11",
+      "filename": "smote_variants-0.1.11-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/19/0c/4a5d816ead61addcae8ac13c28908ed54ea7f93251026b56e61738d8e3d7/smote_variants-0.1.11-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "b21c119cac18f039d6e8613897dfbb96604ca6686680d6bd4c0e95aa505ee308",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.1.12",
+      "filename": "smote_variants-0.1.12-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ae/31/8169040e2d7ea1a8d067823ad08ceb4aff7941c1f8c1a0324257b7e154a5/smote_variants-0.1.12-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "84a559f99712061725174c65575812a46df6d52d9994d88a72f3dd1ae3df9dcc",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.1.13",
+      "filename": "smote_variants-0.1.13-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ef/f0/e86695c8aeba1bca447966e9d937df6b18d3bf036a94275111ea4ea5867e/smote_variants-0.1.13-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "83a3d76280c6bc8114731e0fb2eac6a5ccbf1d1e77d35b57778fdfe4c51b107f",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.1.14",
+      "filename": "smote_variants-0.1.14-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d0/0d/03cf7f617589dc736dd309b1d7b81c88de95fd3cfdf6d5a30aa48b0927c8/smote_variants-0.1.14-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "13c829caab6dfc267a8de671a9630451ed9c36c0abd59e68f3cdb86099f38b8a",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.1.15",
+      "filename": "smote_variants-0.1.15-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a2/43/718572d1d657526458f569967e9742d876e02f9e74e953b79dbffb252913/smote_variants-0.1.15-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "54410399361e657ab955592fcba4061bc118fb0c6527e780b2450e4699b4ff95",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.1.17",
+      "filename": "smote_variants-0.1.17-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/27/3d/7a1683ebd1e09f20616073a3f32fb00933291683f49356e7854fc8278061/smote_variants-0.1.17-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "3d8f082f29bf678e1adb821742d16d19cccda88dfbb1ba98b744d2e40753a7dc",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.1.19",
+      "filename": "smote_variants-0.1.19-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/81/29/54ecc4a973d2fde2ce03653948bc49f9d75e2d51ee12d14842fdc3be69e0/smote_variants-0.1.19-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "85c1c7770f9c551443195b23e03f49e094408456e0575813b77111627e4454bf",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.1.2",
+      "filename": "smote_variants-0.1.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/25/b1/e81393c7c775d353846920d9c1929c8fa6b3e6db12ef98f16e9ce2681659/smote_variants-0.1.2-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "5e7bda5017262234f197a5f6d31c6df34686893589c576418a77018c82d6452e",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/_smote_variants.py"
+        ]
+      }
+    },
+    {
+      "version": "0.1.20",
+      "filename": "smote_variants-0.1.20-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/f9/f2/4b3efb5e12fb3041313cd8dc0e72921eab06b59a80d9a166e7d256f82006/smote_variants-0.1.20-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "fb7d9e486d8a5612f1a40921ab4ef337a224db87466529660ebb8af9a1e18b4f",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.1.21",
+      "filename": "smote_variants-0.1.21-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/26/7c/fcb2857b4460b005e7db083226597d752a0e2729996293687fc97c6882e5/smote_variants-0.1.21-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "b85dbaf61d59d5e3883b9f8850326a32f0a253b84355c3c3adcf146a290c04ce",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.1.22",
+      "filename": "smote_variants-0.1.22-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/e2/11/0b41d2e77978fdd374d10e2d001570511a282086052cd5635d4bf316e4d7/smote_variants-0.1.22-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "6b12345a135350b51be412872e29e113dc8d36e851d95b2869e85ed24f05d951",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.1.23",
+      "filename": "smote_variants-0.1.23-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/90/3a/c2f4c482c1e5d14d7bf997bb7efe19cedfdbe98c6f7870ea91083d663997/smote_variants-0.1.23-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "39a90589591a2016f1ee18c8358ad592569b7ca6cf41e076090a6db14127ec4a",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.1.24",
+      "filename": "smote_variants-0.1.24-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/29/6a/596a3b04e7aaec18caacf6f9d2a363514d3297bf658cac306e957a194b0d/smote_variants-0.1.24-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "30d1fb7eb081d2d98bf271f9acdfc538c07e6e4185d6d850a4274931607cbeac",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.1.5",
+      "filename": "smote_variants-0.1.5-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/59/56/163f11a5c32eae1682c11b2d14226686a31b99b88c450a75d206de52b7eb/smote_variants-0.1.5-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "f2b7e1638ab289f8a4524fc6fafc3445f334cb5021f4236a1fc41125b3151f3d",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.1.6",
+      "filename": "smote_variants-0.1.6-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ef/0a/5569cbe04123801766a822c619bb301f4ff42196aec19e8ecd9ddaf04989/smote_variants-0.1.6-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "61038302a91ab3d5ab0c87ff61d6d45e3c194c32bcc10e0fecc2133fe55781b4",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.1.7",
+      "filename": "smote_variants-0.1.7-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/27/f5/38801a043b7e3632ac24e747e0d33eb970c54000ad5c5feb07d0325b1985/smote_variants-0.1.7-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "6c799d555c1d2ffc33c24e77ee81ce48a1a77935772ac14dd299c2b1bd442e19",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.1.8",
+      "filename": "smote_variants-0.1.8-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/3c/f4/1280652c6ae1cda3c2d9c4729a5d8d58658ebef500f7be3a15ea7947dfe3/smote_variants-0.1.8-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "f24e7943a602c64e616caef120c98b0b55188780d27fe507efcdb753373aaa03",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.1.9",
+      "filename": "smote_variants-0.1.9-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/54/60/79cf94fead5729faea358e2008019cd5986fccf7a5ade60bc3e7500c070c/smote_variants-0.1.9-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "a4946359d9d250951ab1d797966c948e761ca7c6bb69e8e7928820d16204d0f7",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.2.0",
+      "filename": "smote_variants-0.2.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/bc/4a/4586705d85c827be449cd01ca3a680c97235d6f4ffcd13be767a2c05d42a/smote_variants-0.2.0-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "99c65d6752a2805e07c9194946fb6232d64d18dbe9d1dfa82121f717b407954a",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.2.1",
+      "filename": "smote_variants-0.2.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/6a/a2/ee1d6b4a80ccd99cb7844d4b700d1e4bbf92adfd0301c48495f7ebdab7dc/smote_variants-0.2.1-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "6f36a05a4f86e2a9b0be34366172ceb5a7cf32830b1111dba0a1a5d999bc7e1b",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.2.2",
+      "filename": "smote_variants-0.2.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/13/8e/efababe57b6a88cdea5810468efca10c656f6b3e86411e7eabd600822673/smote_variants-0.2.2-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "f1aa07e674c4bec7ab3dd1267e99393d8425654e9de6c2cc58b90e65385b190c",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.2.4",
+      "filename": "smote_variants-0.2.4-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/cb/dd/3d80e1797fe5ce7c0ff8d224ef8239ff7e14a7ea941f550f02454cd9ab44/smote_variants-0.2.4-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "e79aedfb681811cacae1f314cf744506d560a1e2c650ae7d96536f383cc4d208",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [],
+        "RWOS": [],
+        "RWO_sampling": [],
+        "ProWSyn": []
+      }
+    },
+    {
+      "version": "0.2.5",
+      "filename": "smote_variants-0.2.5-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/8c/fd/07b0e92d9c42e8f0a446cc505ff77fe18a81667b611487ddfa111dd7e6bd/smote_variants-0.2.5-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "c38846b1589cd8c011989a3d3923baa501e189cc29139ae7eb852d478b3898a6",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/_smote_variants.py"
+        ]
+      }
+    },
+    {
+      "version": "0.2.6",
+      "filename": "smote_variants-0.2.6-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/f0/29/628e2b83eef74847b5e145e9e16d6fc2968dbedba6c3cba79fec75d81ff5/smote_variants-0.2.6-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "8f8dc11655ab9dc14f8c909c6be024432c9965e4c20ccc512599e9b814d421e6",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/_smote_variants.py"
+        ]
+      }
+    },
+    {
+      "version": "0.3.1",
+      "filename": "smote_variants-0.3.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/58/9b/786b9c99ea1f3af10fe0252d58b395072550ebd9b3b8b331dcd99ab41bde/smote_variants-0.3.1-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "81b9b7579da09c2bb2608253b6ccfed21ef7f5d1659f115869206c41b7ac5831",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/_smote_variants.py"
+        ]
+      }
+    },
+    {
+      "version": "0.3.10",
+      "filename": "smote_variants-0.3.10-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/7a/ee/77e03e6ac054fb956d8d496b17c3cae3af973acb6ecb389978d6d86bbe44/smote_variants-0.3.10-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "927a64796caac5852a20db2e3e72dd7bae924315d5eb36a02253b7d847069190",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/_smote_variants.py"
+        ]
+      }
+    },
+    {
+      "version": "0.3.11",
+      "filename": "smote_variants-0.3.11-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/39/36/8d0ff78abcf14307e4c709f4dfabe60eb5f49d96a1f978c51397b16133f5/smote_variants-0.3.11-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "47e3da3db75275e0b1ab4247ee99ff43245204cc52b87fa8be54e60c11b0ee6a",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/_smote_variants.py"
+        ]
+      }
+    },
+    {
+      "version": "0.3.12",
+      "filename": "smote_variants-0.3.12-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/66/0b/2c70ea70972d98c12cc9dc82ad960681c7f3bc81f852956547aa27e467f2/smote_variants-0.3.12-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "14bc32614c568b7b24eede317c88264008ce2a6837f24d250393ba19465e339b",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/_smote_variants.py"
+        ]
+      }
+    },
+    {
+      "version": "0.3.13",
+      "filename": "smote_variants-0.3.13-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/c2/a9/ce76c71804f935c00e7a4f4222ea83744f88ae140b080e4428535fc88ddc/smote_variants-0.3.13-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "bec10aae1f55166ec4e7b016266c359374f83d0014391b40dae0f0c8b99101fc",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/_smote_variants.py"
+        ]
+      }
+    },
+    {
+      "version": "0.3.3",
+      "filename": "smote_variants-0.3.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/5a/01/1738309c99f2ec3d926ae676db4f98070474012e9b085bdb0e83a3bb11ed/smote_variants-0.3.3-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "f9b869ffa2f2730786cd9ffa8131f1e75b4dfb60125a0e8632a0a7bfaa7ade67",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/_smote_variants.py"
+        ]
+      }
+    },
+    {
+      "version": "0.3.4",
+      "filename": "smote_variants-0.3.4-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/30/87/a73ca5e72d22a2dc4a99c42db9321aafc1b39a34ae36758c7021bdd63ea6/smote_variants-0.3.4-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "d0dc19e1efee99871bbe0250220e5c589da697751556fe9a5d59db0694314978",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/_smote_variants.py"
+        ]
+      }
+    },
+    {
+      "version": "0.3.6",
+      "filename": "smote_variants-0.3.6-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/06/fc/9ad5e2d8da3408f601cc0f6471716fc96d00f898c9d315f894d19e0a9216/smote_variants-0.3.6-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "5138690d29be14c769bf20a8d27327b727e06818e1d6052a8a5d12b3507ceb87",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/_smote_variants.py"
+        ]
+      }
+    },
+    {
+      "version": "0.4.0",
+      "filename": "smote_variants-0.4.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/f6/be/15b4db362d53ded5960da7d439455d2efa4d99f85626145c4bb415fde153/smote_variants-0.4.0-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "3c0ab474a3d61e7182cd8963679cee4be2feddb6e4dab45e49a353cab84ac096",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/_smote_variants.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/_smote_variants.py"
+        ]
+      }
+    },
+    {
+      "version": "0.5.0",
+      "filename": "smote_variants-0.5.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/60/2e/f500e7f7a8063867cefcbf7e86fa5c1ae14196daf0d333edc6aef4fc2446/smote_variants-0.5.0-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "a9fcb5bcd6733c3b6f42324510147342bf41b6bbf7105eec801a80026da0eeb3",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/oversampling/_MWMOTE.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/oversampling/_RWO_sampling.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/oversampling/_ProWSyn.py"
+        ]
+      }
+    },
+    {
+      "version": "0.5.1",
+      "filename": "smote_variants-0.5.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/54/58/797a5ed52aaa2f036a9c772917a1b2d4e294303abc286e150c09fa708d42/smote_variants-0.5.1-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "f503695ed66f63cc678289462bc586324b07ce803c401772d1733c166b4c4cbe",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/oversampling/_MWMOTE.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/oversampling/_RWO_sampling.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/oversampling/_ProWSyn.py"
+        ]
+      }
+    },
+    {
+      "version": "0.6.0",
+      "filename": "smote_variants-0.6.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/08/bd/0b863be9c1b19f2a95e4991f99856bca45e6c36f13545ab8978153b5f1fa/smote_variants-0.6.0-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "2f86c5f4dc8b5179d8fcb0a36a10e4ef0fd08128cba9f47ed0db64e18d7875bf",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/oversampling/_mwmote.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/oversampling/_rwo_sampling.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/oversampling/_prowsyn.py"
+        ]
+      }
+    },
+    {
+      "version": "0.6.1",
+      "filename": "smote_variants-0.6.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/68/1e/2f2f295692e12c88288ba4744f63cc32046c2a367943b2a95eacbfecc25d/smote_variants-0.6.1-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "560acffff6b2858b428ed5bf01345434fc134cdef0c24cb461f93e97889ae228",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/oversampling/_mwmote.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/oversampling/_rwo_sampling.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/oversampling/_prowsyn.py"
+        ]
+      }
+    },
+    {
+      "version": "0.6.11",
+      "filename": "smote_variants-0.6.11-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/9c/5e/c4f726a06198721fe394abbe1cbf0eb7f5d498b3088eb8a2c57f1fc4470f/smote_variants-0.6.11-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "72784d97831d5c0317df536e28aaa38ffe56fb34c2a13ff04af25cadcdcd2480",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/oversampling/_mwmote.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/oversampling/_rwo_sampling.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/oversampling/_prowsyn.py"
+        ]
+      }
+    },
+    {
+      "version": "0.6.3",
+      "filename": "smote_variants-0.6.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/dc/c6/2f82e8bb6c547a2359278550856fd8adff35164922dab28083566771d4a6/smote_variants-0.6.3-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "92c2235e5687e3c0e20bea35100593390bda74b0d4dbc67f29386dcb6eb38cf8",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/oversampling/_mwmote.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/oversampling/_rwo_sampling.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/oversampling/_prowsyn.py"
+        ]
+      }
+    },
+    {
+      "version": "0.6.4",
+      "filename": "smote_variants-0.6.4-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/95/62/99a2a70da2030bbd03e18941d5dae12ddb0718c2dc9f886b574453e5c4c5/smote_variants-0.6.4-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "5923eaad56e1df90c9b8828c1618a06c214335702d54f1df0dbb630ce4710ec8",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/oversampling/_mwmote.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/oversampling/_rwo_sampling.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/oversampling/_prowsyn.py"
+        ]
+      }
+    },
+    {
+      "version": "0.6.5",
+      "filename": "smote_variants-0.6.5-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/dd/d4/405829d6e6e6bb8f6ebb50522f7f9b6f12fe1d779f4b9cae1b115b79fd73/smote_variants-0.6.5-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "2e1cd11a51906fdba8aadafc35cba06301ba734fb004619d5f549c6f80b526e1",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/oversampling/_mwmote.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/oversampling/_rwo_sampling.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/oversampling/_prowsyn.py"
+        ]
+      }
+    },
+    {
+      "version": "0.6.6",
+      "filename": "smote_variants-0.6.6-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/79/bf/601f55d397b826b9dd97dac178df210141cc52c277fb0a4bb774d85800d5/smote_variants-0.6.6-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "7feac8f9c567045425bbe38494f95a21553b5b2b87f71536a23414686f759744",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/oversampling/_mwmote.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/oversampling/_rwo_sampling.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/oversampling/_prowsyn.py"
+        ]
+      }
+    },
+    {
+      "version": "0.6.7",
+      "filename": "smote_variants-0.6.7-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/b6/97/fbdc8c4f3ae8edebfefedcf1c73304a7f24cef212594164ae5c47953632e/smote_variants-0.6.7-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "085180fc5f6dc283deff21920585dccd43b1acf17917742b88815f07e01d088e",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/oversampling/_mwmote.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/oversampling/_rwo_sampling.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/oversampling/_prowsyn.py"
+        ]
+      }
+    },
+    {
+      "version": "0.6.8",
+      "filename": "smote_variants-0.6.8-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ef/d3/de9d3c1b2ab022d320ed632311c99c3b27278cfd101bccc5b902c96e80ff/smote_variants-0.6.8-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "761b850b74d70406954efd54cecaaa206758edfb27a5af74cb92600ffaae475a",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/oversampling/_mwmote.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/oversampling/_rwo_sampling.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/oversampling/_prowsyn.py"
+        ]
+      }
+    },
+    {
+      "version": "0.6.9",
+      "filename": "smote_variants-0.6.9-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/c7/20/1a9de6d40b978a69627d9c366af4722e80a59ced3e9f7df93d4bbabb32d8/smote_variants-0.6.9-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "f6c674d35588b51b49813577acf86aacbade2668c3023c11ad97cc36d189dd9e",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/oversampling/_mwmote.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/oversampling/_rwo_sampling.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/oversampling/_prowsyn.py"
+        ]
+      }
+    },
+    {
+      "version": "0.7.0",
+      "filename": "smote_variants-0.7.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/9b/3a/a745d2744ef8c30b595a14fa22bdbeedabfedb3c772b6cbdf8f286130da0/smote_variants-0.7.0-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "961bc3481b6e3b2dbe53691c403ddbdec96caa6a978c009ccbad1e674f05b98e",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/oversampling/_mwmote.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/oversampling/_rwo_sampling.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/oversampling/_prowsyn.py"
+        ]
+      }
+    },
+    {
+      "version": "0.7.1",
+      "filename": "smote_variants-0.7.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/54/e0/26bd96c004c37d45b56f121e40bc5641038cfb78104f949c283791256ead/smote_variants-0.7.1-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "19743312d5fcd99a71dc30497251f1aac91f8593f630e6c55ec29945789f34d7",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/oversampling/_mwmote.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/oversampling/_rwo_sampling.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/oversampling/_prowsyn.py"
+        ]
+      }
+    },
+    {
+      "version": "0.7.3",
+      "filename": "smote_variants-0.7.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ee/94/9e7a507de0628dc8b9eedc38535472d0a086cbda86d2e85d126f9dd889a1/smote_variants-0.7.3-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "51425df3ae21f941f050def8363c02ead350941a74c0f17d072a7108c254b95c",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/oversampling/_mwmote.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/oversampling/_rwo_sampling.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/oversampling/_prowsyn.py"
+        ]
+      }
+    },
+    {
+      "version": "1.0.1",
+      "filename": "smote_variants-1.0.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/48/5e/9fccdd174be74aff92248e06e0d56592171ec4c52f0c2aef8d771c304fad/smote_variants-1.0.1-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "sha256": "3e1688679a4a6d3798e4c5a7ae200bc69c37d4c6c74e03321da6cf2746b5de6a",
+      "classes": {
+        "ProWRAS": [],
+        "LoRAS": [],
+        "MWMOTE": [
+          "smote_variants/oversampling/_mwmote.py"
+        ],
+        "RWOS": [],
+        "RWO_sampling": [
+          "smote_variants/oversampling/_rwo_sampling.py"
+        ],
+        "ProWSyn": [
+          "smote_variants/oversampling/_prowsyn.py"
+        ]
+      }
+    }
+  ]
+}

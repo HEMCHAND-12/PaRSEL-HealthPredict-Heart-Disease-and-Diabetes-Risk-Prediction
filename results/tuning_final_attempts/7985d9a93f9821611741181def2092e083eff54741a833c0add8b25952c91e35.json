@@ -1,0 +1,20 @@
+{
+  "run_key": "TUNED:diabetes:f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b:e22794052e7b0d57141637e96880a0871bb39351af13f8a53951d3038a0835d0:search_v1",
+  "identity": "TUNED:diabetes:f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b:e22794052e7b0d57141637e96880a0871bb39351af13f8a53951d3038a0835d0",
+  "track": "diabetes",
+  "config_sha256": "e22794052e7b0d57141637e96880a0871bb39351af13f8a53951d3038a0835d0",
+  "source_sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+  "selected_candidate": "pac_v1",
+  "model": "PAC",
+  "sampler": "ProWRAS_reimplementation",
+  "sampler_implementation": "re-implementation, not reference code",
+  "reducer": "LDA",
+  "candidate_parameters": "{\"id\": \"pac_v1\", \"model\": \"PAC\", \"parameters\": {\"C\": 0.01, \"random_state\": 42}, \"sampling_policy\": \"near_balanced_noop\"}",
+  "cv_mean": 0.7693212635754699,
+  "selection_metric": "average_precision",
+  "cv_run_keys": "[\"TUNED:diabetes:f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b:e22794052e7b0d57141637e96880a0871bb39351af13f8a53951d3038a0835d0:cv:pac_v1:fold0:search_v1\", \"TUNED:diabetes:f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b:e22794052e7b0d57141637e96880a0871bb39351af13f8a53951d3038a0835d0:cv:pac_v1:fold1:search_v1\", \"TUNED:diabetes:f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b:e22794052e7b0d57141637e96880a0871bb39351af13f8a53951d3038a0835d0:cv:pac_v1:fold2:search_v1\"]",
+  "threshold": 0.5,
+  "timeout_seconds": 600,
+  "status": "started",
+  "error": ""
+}

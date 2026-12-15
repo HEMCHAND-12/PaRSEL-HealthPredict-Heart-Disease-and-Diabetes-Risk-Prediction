@@ -1,0 +1,14 @@
+# Verified Linux launch
+cd "/home/hemchand/Major project"
+source .venv/bin/activate
+python -m streamlit run app.py --server.address 127.0.0.1 --server.port 8501 --server.headless true --browser.gatherUsageStats false
+
+# Health check from another terminal
+curl http://127.0.0.1:8501/_stcore/health
+
+# Windows PowerShell
+Set-Location "C:\path\to\Major project"
+.\.venv\Scripts\Activate.ps1
+python -m streamlit run app.py --server.address 127.0.0.1 --server.port 8501 --server.headless true --browser.gatherUsageStats false
+
+# Stop in the launch terminal: Ctrl+C

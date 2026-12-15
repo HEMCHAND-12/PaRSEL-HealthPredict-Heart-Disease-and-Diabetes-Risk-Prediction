@@ -1,0 +1,13 @@
+{
+  "run_key": "TUNED:diabetes:f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b:e22794052e7b0d57141637e96880a0871bb39351af13f8a53951d3038a0835d0:cv:stack_true_25:fold0:search_v1",
+  "identity": "TUNED:diabetes:f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b:e22794052e7b0d57141637e96880a0871bb39351af13f8a53951d3038a0835d0:cv:stack_true_25:fold0",
+  "track": "diabetes",
+  "config_sha256": "e22794052e7b0d57141637e96880a0871bb39351af13f8a53951d3038a0835d0",
+  "source_sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+  "candidate": "stack_true_25",
+  "fold": 0,
+  "seed": 42,
+  "timeout_seconds": 1800,
+  "status": "started",
+  "error": ""
+}

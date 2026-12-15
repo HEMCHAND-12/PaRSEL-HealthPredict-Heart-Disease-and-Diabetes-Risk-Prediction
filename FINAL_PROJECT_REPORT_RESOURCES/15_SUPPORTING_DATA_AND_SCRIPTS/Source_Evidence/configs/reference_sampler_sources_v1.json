@@ -1,0 +1,78 @@
+{
+  "id": "reference_sampler_sources_v1",
+  "schema_version": 1,
+  "scope": "Algorithm-author sources with explicit project compatibility, seed, execution and exact-count adapters; not verified PaRSEL author code",
+  "cache_directory": "external/sampler_sources",
+  "sources": {
+    "prowras": {
+      "repo": "https://github.com/COSPOV/ProWRAS",
+      "commit": "3f8c72485c78b020acab54681f3dcd57f8ea4761",
+      "license_note": "MIT declared in upstream setup.py; repository has no standalone LICENSE file",
+      "source_file": "Library/prowras/prowras.py",
+      "files": {
+        "Library/prowras/prowras.py": {
+          "url": "https://raw.githubusercontent.com/COSPOV/ProWRAS/3f8c72485c78b020acab54681f3dcd57f8ea4761/Library/prowras/prowras.py",
+          "sha256": "49b0ae5202faf37f2201bc48b8364862c174c969ce36724570c86191ef201887",
+          "cache_name": "prowras_3f8c72485c78b020acab54681f3dcd57f8ea4761_prowras.py"
+        },
+        "Library/setup.py": {
+          "url": "https://raw.githubusercontent.com/COSPOV/ProWRAS/3f8c72485c78b020acab54681f3dcd57f8ea4761/Library/setup.py",
+          "sha256": "f16b9b46afa84b8cde4335a44d2d4ccc42d6fca874c8af068c093484b90f4ab7",
+          "cache_name": "prowras_3f8c72485c78b020acab54681f3dcd57f8ea4761_setup.py"
+        }
+      }
+    },
+    "loras": {
+      "repo": "https://github.com/sbi-rostock/LoRAS",
+      "commit": "a75c6c3ee1556e0d916f6a64235e270b44c1312a",
+      "license_note": "MIT; upstream LICENSE retained with local source",
+      "source_file": "loras/loras.py",
+      "files": {
+        "loras/loras.py": {
+          "url": "https://raw.githubusercontent.com/sbi-rostock/LoRAS/a75c6c3ee1556e0d916f6a64235e270b44c1312a/loras/loras.py",
+          "sha256": "ba28e0e2c0a6a49504fb71ea7f3a526327eb0324eaa7e8aa8382362c638e267b",
+          "cache_name": "loras_a75c6c3ee1556e0d916f6a64235e270b44c1312a_loras.py"
+        },
+        "LICENSE": {
+          "url": "https://raw.githubusercontent.com/sbi-rostock/LoRAS/a75c6c3ee1556e0d916f6a64235e270b44c1312a/LICENSE",
+          "sha256": "3cb025363b87d613d69c043ae7d19b6ab05d061da11e5b05752520977788ee41",
+          "cache_name": "loras_a75c6c3ee1556e0d916f6a64235e270b44c1312a_LICENSE"
+        }
+      }
+    }
+  },
+  "adaptations": {
+    "prowras": [
+      "Module-local legacy ragged NumPy array conversion",
+      "Replace clock-derived seed with declared random_state; restore global NumPy state and warning filters",
+      "Map arbitrary binary labels to upstream minority=1 convention",
+      "Restore original input order and truncate only the synthetic suffix to the requested exact class deficit"
+    ],
+    "loras": [
+      "Replace process pool with serial execution of independent neighborhoods inside the existing killable fit process",
+      "Compute only the prefix of neighborhoods needed for deterministic exact-deficit truncation; no synthetic prefix values changed",
+      "Set generated points per neighborhood from the training class deficit; preserve upstream neighborhood, shadow-noise and affine-weight mathematics",
+      "Restore global NumPy RNG state and original input rows; keep all input/evaluation rows"
+    ]
+  },
+  "prowras_schemes": {
+    "HGV": {
+      "convex_nbd": 1000,
+      "max_concov": "2"
+    },
+    "HLV": {
+      "convex_nbd": 5,
+      "max_concov": "2"
+    },
+    "LGV": {
+      "convex_nbd": 1000,
+      "max_concov": "number_of_reduced_features"
+    },
+    "LLV": {
+      "convex_nbd": 5,
+      "max_concov": "number_of_reduced_features"
+    }
+  },
+  "scheme_source": "https://github.com/COSPOV/ProWRAS/blob/3f8c72485c78b020acab54681f3dcd57f8ea4761/Benchmarking/model_notebook.ipynb",
+  "scheme_limit": "With one LDA component, the upstream max_concov < n_features branch cannot represent its higher-dimensional high-variance regimes. The original condition is retained, not repaired."
+}

@@ -1,0 +1,26 @@
+{
+  "source_url": "https://data.openml.org/datasets/0000/0037/dataset_37.arff",
+  "metadata_url": "https://www.openml.org/api/v1/json/data/37",
+  "openml_id": "37",
+  "version": "1",
+  "retrieved": "2026-12-09T13:30:15+05:30",
+  "provider_licence": "Public",
+  "provider_status": "active",
+  "original_data_url": "https://archive.ics.uci.edu/ml/datasets/pima+indians+diabetes",
+  "provider_md5": "3cbaa3e54586aa88cf6aacb4033e4470",
+  "source_sha256": "4eddd5b2b64679e8888348e306520a393d6a28e1ddc9643cfb76fc5d912d6d40",
+  "sha256": "9f4d475c57cbdfc9dcf2d789598de0f3a68e745bcd1763d0ebad4c98c4c5367d",
+  "conversion": "Lossless native-column ARFF-to-CSV format conversion; class tested_negative/tested_positive encoded as original 0/1. No feature imputation, filtering or adaptation.",
+  "native_columns": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age",
+    "Outcome"
+  ],
+  "rows": 768
+}

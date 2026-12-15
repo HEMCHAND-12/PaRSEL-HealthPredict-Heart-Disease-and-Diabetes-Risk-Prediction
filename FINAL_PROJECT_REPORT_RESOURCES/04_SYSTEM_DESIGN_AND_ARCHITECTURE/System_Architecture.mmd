@@ -1,0 +1,13 @@
+flowchart TD
+  u["User browser"]
+  s["Streamlit app.py"]
+  v["Encode and validate inputs"]
+  h["Verified heart pointer + saved pipeline"]
+  d["Saved diabetes pipeline + model card"]
+  o["Score, threshold and class display"]
+  u --> s
+  s --> v
+  v --> h
+  v --> d
+  h --> o
+  d --> o

@@ -1,0 +1,99 @@
+{
+  "model_name": "PaRSEL SMOTE + LogitBoost-style meta learner",
+  "selection": "Highest mean F1 among saved E1/E4/E5 CV candidates; see docs/decisions.md.",
+  "sampler": "SMOTE(random_state=42, k_neighbors=5) within each OOF training fold and final fit",
+  "base_models": [
+    "PAC",
+    "Ridge",
+    "SGD",
+    "XGBoost"
+  ],
+  "meta_model": "GradientBoostingClassifier(loss='log_loss', n_estimators=100, random_state=42)",
+  "calibrator": null,
+  "thresholds": {
+    "max_f1": 0.5864952594197529,
+    "recall_at_least_0.90": 0.10890595368473201
+  },
+  "default_threshold": "max_f1",
+  "screening_threshold": "recall_at_least_0.90",
+  "threshold_validation": {
+    "split": "first StratifiedGroupKFold(5), grouped on identical predictor tuples",
+    "seed": 42,
+    "fit_rows": 63999,
+    "validation_rows": 16000,
+    "threshold_selection": "max F1; highest threshold with validation recall >= 0.90",
+    "validation_class_counts": {
+      "0": 14640,
+      "1": 1360
+    }
+  },
+  "features": [
+    "gender",
+    "smoking_history",
+    "age",
+    "hypertension",
+    "heart_disease",
+    "bmi",
+    "HbA1c_level",
+    "blood_glucose_level"
+  ],
+  "categorical_inputs": {
+    "gender": [
+      "Female",
+      "Male",
+      "Other"
+    ],
+    "smoking_history": [
+      "No Info",
+      "current",
+      "ever",
+      "former",
+      "never",
+      "not current"
+    ]
+  },
+  "training_input_ranges": {
+    "age": [
+      0.08,
+      80.0
+    ],
+    "bmi": [
+      10.01,
+      95.69
+    ],
+    "HbA1c_level": [
+      3.5,
+      9.0
+    ],
+    "blood_glucose_level": [
+      80.0,
+      300.0
+    ]
+  },
+  "training_rows": 79999,
+  "training_class_counts": {
+    "0": 73199,
+    "1": 6800
+  },
+  "fixed_seeds": {
+    "split": 42,
+    "oof": 42,
+    "sampler": 42,
+    "base_estimators": 42,
+    "meta_estimator": 42
+  },
+  "versions": {
+    "python": "3.14.4",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "imbalanced-learn": "0.14.2",
+    "xgboost": "2.1.4",
+    "joblib": "1.6.0",
+    "scipy": "1.18.1"
+  },
+  "training_fit_seconds_including_validation_fit": 36.97816819399986,
+  "test_rows": 20001,
+  "warning": "The positive-class score is uncalibrated; this artifact is for educational use only.",
+  "demo_streamlit_version": "1.65.0"
+}

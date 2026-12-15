@@ -1,0 +1,155 @@
+/home/hemchand/Major project/.venv/lib/python3.14/site-packages/sklearn/utils/deprecation.py:71: FutureWarning: Class PassiveAggressiveClassifier is deprecated; this is deprecated in version 1.8 and will be removed in 1.10. Use `SGDClassifier(loss='hinge', penalty=None, learning_rate='pa1', eta0=1.0)` instead.
+  warnings.warn(msg, category=FutureWarning)
+Heart card: /home/hemchand/Major project/models/heart_paper_models/bb1b4b3f2a18d4a42257a42db84d89ebdfc23af1700d129107a442a9a181a59f.json
+Heart thresholds {'fixed_0.50': 0.5}
+Diabetes thresholds {'max_f1': 0.5864952594197529, 'recall_at_least_0.90': 0.10890595368473201}
+[
+  {
+    "id": 1,
+    "mode": "Heart disease risk",
+    "input": {
+      "age": 53.07597535934291,
+      "gender": "Woman",
+      "height": 155.0,
+      "weight": 59.5,
+      "ap_hi": 120.0,
+      "ap_lo": 85.0,
+      "cholesterol": "Normal",
+      "gluc": "Normal",
+      "smoke": "No",
+      "alco": "No",
+      "active": "Yes"
+    },
+    "result": {
+      "probability": 0.29947005045400515,
+      "threshold": 0.5,
+      "predicted_class": 0,
+      "threshold_name": "fixed_0.50"
+    },
+    "score_seconds": 0.05721959200002402,
+    "source": "splits/heart_cardio_demo_test_rows.csv data row 1",
+    "expected": "Unknown: fixture contains no outcome labels"
+  },
+  {
+    "id": 2,
+    "mode": "Heart disease risk",
+    "input": {
+      "age": 57.71663244353183,
+      "gender": "Woman",
+      "height": 160.0,
+      "weight": 59.0,
+      "ap_hi": 130.0,
+      "ap_lo": 90.0,
+      "cholesterol": "Normal",
+      "gluc": "Normal",
+      "smoke": "No",
+      "alco": "No",
+      "active": "Yes"
+    },
+    "result": {
+      "probability": 0.5888966065396273,
+      "threshold": 0.5,
+      "predicted_class": 1,
+      "threshold_name": "fixed_0.50"
+    },
+    "score_seconds": 0.019233718999998928,
+    "source": "splits/heart_cardio_demo_test_rows.csv data row 2",
+    "expected": "Unknown: fixture contains no outcome labels"
+  },
+  {
+    "id": 3,
+    "mode": "Heart disease risk",
+    "input": {
+      "age": 41.42094455852156,
+      "gender": "Man",
+      "height": 175.0,
+      "weight": 88.0,
+      "ap_hi": 120.0,
+      "ap_lo": 80.0,
+      "cholesterol": "Above normal",
+      "gluc": "Normal",
+      "smoke": "No",
+      "alco": "No",
+      "active": "Yes"
+    },
+    "result": {
+      "probability": 0.447041793967568,
+      "threshold": 0.5,
+      "predicted_class": 0,
+      "threshold_name": "fixed_0.50"
+    },
+    "score_seconds": 0.018872771000019384,
+    "source": "splits/heart_cardio_demo_test_rows.csv data row 3",
+    "expected": "Unknown: fixture contains no outcome labels"
+  },
+  {
+    "id": 4,
+    "mode": "Diabetes risk",
+    "input": {
+      "gender": "Male",
+      "age": 28.0,
+      "hypertension": "No",
+      "heart_disease": "No",
+      "smoking_history": "never",
+      "bmi": 23.0,
+      "HbA1c_level": 5.0,
+      "blood_glucose_level": 100.0
+    },
+    "result": {
+      "probability": 0.0007099389933069179,
+      "threshold": 0.5864952594197529,
+      "predicted_class": 0,
+      "threshold_name": "max_f1"
+    },
+    "score_seconds": 0.022507113000017398,
+    "source": "Constructed valid demonstration profile",
+    "expected": "Unknown: no independently measured outcome"
+  },
+  {
+    "id": 5,
+    "mode": "Diabetes risk",
+    "input": {
+      "gender": "Female",
+      "age": 65.0,
+      "hypertension": "Yes",
+      "heart_disease": "Yes",
+      "smoking_history": "former",
+      "bmi": 35.0,
+      "HbA1c_level": 8.5,
+      "blood_glucose_level": 250.0
+    },
+    "result": {
+      "probability": 0.9977255080053812,
+      "threshold": 0.5864952594197529,
+      "predicted_class": 1,
+      "threshold_name": "max_f1"
+    },
+    "score_seconds": 0.023772598999983074,
+    "source": "Constructed valid demonstration profile",
+    "expected": "Unknown: no independently measured outcome"
+  },
+  {
+    "id": 6,
+    "mode": "Heart disease risk",
+    "input": {
+      "age": 53.07597535934291,
+      "gender": "Woman",
+      "height": 155.0,
+      "weight": 59.5,
+      "ap_hi": 120.0,
+      "ap_lo": 120.0,
+      "cholesterol": "Normal",
+      "gluc": "Normal",
+      "smoke": "No",
+      "alco": "No",
+      "active": "Yes"
+    },
+    "result": null,
+    "score_seconds": null,
+    "source": "Case 01 with diastolic pressure equal to systolic pressure",
+    "expected": "Prediction blocked",
+    "warnings": [
+      "Diastolic blood pressure must be lower than systolic blood pressure."
+    ]
+  }
+]

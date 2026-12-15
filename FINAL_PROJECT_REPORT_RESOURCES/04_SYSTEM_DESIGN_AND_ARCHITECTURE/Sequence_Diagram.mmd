@@ -1,0 +1,10 @@
+flowchart TD
+  u["1. User requests estimate"]
+  a["2. app.py encodes input"]
+  v["3. Heart plausibility check"]
+  p["4. Saved pipeline returns score"]
+  o["5. App applies threshold and displays"]
+  u --> a
+  a --> v
+  v --> p
+  p --> o

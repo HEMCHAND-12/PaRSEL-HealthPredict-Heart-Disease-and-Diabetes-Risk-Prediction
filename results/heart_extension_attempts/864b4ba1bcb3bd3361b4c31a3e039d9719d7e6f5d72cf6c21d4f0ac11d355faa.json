@@ -1,0 +1,19 @@
+{
+  "run_key": "HEART_EXTENSION_FINAL:uci_heart:b06eacf192ffc4c073cf3d81efd6f9bd3e5c3d469e4e165a2dbc812dd46abe81:assessment_v1",
+  "search_key": "HEART_EXTENSION:heart_native_search_v2:2d3601ff15e2b0e39a61542a0a08b14504d8d3cf06b9176d2f884694c30178ba",
+  "track": "uci_heart",
+  "phase": "final",
+  "scope": "frozen_configuration",
+  "candidate": "native_cat_deep",
+  "fold": 0,
+  "status": "started",
+  "error": "",
+  "config_sha256": "2d3601ff15e2b0e39a61542a0a08b14504d8d3cf06b9176d2f884694c30178ba",
+  "code_sha256": "cf13a626f75491f8a8140a66e0adac065aad38ad8f5c5c0e4bd17fcd7d8b2a02",
+  "selection_metric": "accuracy",
+  "threshold": 0.5,
+  "timeout_seconds": 600,
+  "timestamp": "2026-12-10T15:57:39+05:30",
+  "selection_cv_mean": 0.8052805280528053,
+  "selection_run_keys": "[\"HEART_EXTENSION:heart_native_search_v2:2d3601ff15e2b0e39a61542a0a08b14504d8d3cf06b9176d2f884694c30178ba:uci_heart:training_cv:full_development:native_cat_deep:fold0\", \"HEART_EXTENSION:heart_native_search_v2:2d3601ff15e2b0e39a61542a0a08b14504d8d3cf06b9176d2f884694c30178ba:uci_heart:training_cv:full_development:native_cat_deep:fold1\", \"HEART_EXTENSION:heart_native_search_v2:2d3601ff15e2b0e39a61542a0a08b14504d8d3cf06b9176d2f884694c30178ba:uci_heart:training_cv:full_development:native_cat_deep:fold2\"]"
+}

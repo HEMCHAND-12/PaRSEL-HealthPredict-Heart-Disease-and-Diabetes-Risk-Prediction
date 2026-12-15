@@ -1,0 +1,6 @@
+{
+  "source_rows": 70000,
+  "development_rows": 55999,
+  "evaluation": "Nested CV on the existing training partition only; original test not rescored",
+  "partition_sha256": "883f2bd3edfa353cf015a55cad4aba8d7d171f2ce015c5b3385524ca578cd5c8"
+}

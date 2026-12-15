@@ -1,0 +1,13 @@
+{
+  "id": "standalone_logitboost_v1",
+  "version": "standalone_logitboost_v1",
+  "reason": "Complete the published standalone LogitBoost comparison cells, separate from its already evaluated meta-learner role.",
+  "tracks": ["diabetes", "heart"],
+  "samplers": ["ROS", "SMOTE", "ADASYN", "Borderline-SMOTE", "ProWRAS_reimplementation", "LoRAS_reimplementation", "MWMOTE_reference", "RWOS_reference"],
+  "reducers": ["none", "RFE", "LDA", "FA"],
+  "model": "LogitBoost_true",
+  "parameters": {"n_estimators": 50, "learning_rate": 1.0, "max_depth": 1, "random_state": 42},
+  "budget": {"cells": 64, "timeout_seconds_per_cell": 600, "memory_limit_mb": 2048},
+  "selection": "All cases evaluated at fixed defaults; no threshold, seed, parameter or model selection from test scores",
+  "comparability": "Project true LogitBoost implementation; author-code equivalence and the exact heart Table 12 dataset remain unverified"
+}

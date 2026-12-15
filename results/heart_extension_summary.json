@@ -1,0 +1,151 @@
+{
+  "source_ledger": "results/heart_extension.csv",
+  "source_ledger_sha256": "c6cadccfd612edbebf8509c35a25e863914d4f229c9c1804aab65814d47e14b6",
+  "rows": 201,
+  "statuses": {
+    "ok": 201
+  },
+  "tracks": {
+    "cardio_training": {
+      "nested_training_cv": {
+        "accuracy": 0.7356917087805139,
+        "correct": 41198,
+        "rows": 55999,
+        "mean_fold_roc_auc": 0.8016726043074384,
+        "label": "Pooled accuracy from nested held-out development folds; mean fold AUC, not pooled AUC",
+        "run_keys": [
+          "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:cardio_training:nested_assessment:outer0:lightgbm_compact:fold0",
+          "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:cardio_training:nested_assessment:outer1:lightgbm_conservative:fold1",
+          "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:cardio_training:nested_assessment:outer2:lightgbm_conservative:fold2"
+        ]
+      },
+      "final_configurations": [
+        {
+          "run_key": "HEART_EXTENSION_FINAL:cardio_training:bea2f4286342c745e0c4d629f0c2c3972c1c093e5f45e49bfcddfcf2bd7ea37c:assessment_v1",
+          "search_key": "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7",
+          "track": "cardio_training",
+          "phase": "final",
+          "scope": "frozen_configuration",
+          "candidate": "lightgbm_regularized",
+          "fold": "0",
+          "status": "ok",
+          "error": "",
+          "config_sha256": "a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7",
+          "code_sha256": "0083bb2cce03e9516f9f8ce058aace4858eb6816b73964c9d3ca7a12bc55be4c",
+          "selection_metric": "accuracy",
+          "selection_cv_mean": "0.736209562566302",
+          "selection_run_keys": "[\"HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:cardio_training:training_cv:full_development:lightgbm_regularized:fold0\", \"HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:cardio_training:training_cv:full_development:lightgbm_regularized:fold1\", \"HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:cardio_training:training_cv:full_development:lightgbm_regularized:fold2\"]",
+          "fit_seconds": "2.447185234999779",
+          "timeout_seconds": "600",
+          "train_rows": "55999",
+          "test_rows": "",
+          "correct": "",
+          "accuracy": "",
+          "roc_auc": "",
+          "precision": "",
+          "recall": "",
+          "f1": "",
+          "pr_auc": "",
+          "threshold": "0.5",
+          "sampling_audit": "[]",
+          "artifact": "models/heart_extensions/b31f163dd5b7ff0f716cbdaed25f1c0c8873e537fc69062ae39e9f00c2a1fde1.joblib",
+          "artifact_sha256": "6e0c2d089d690dcf2dc9208a545f980517c5ccef5809131dd119b7c18893b915",
+          "predictions": "",
+          "predictions_sha256": "",
+          "evaluation_label": "Training-only selected refit; no held-out accuracy measured",
+          "timestamp": "2026-12-10T14:54:11+05:30"
+        }
+      ]
+    },
+    "uci_heart": {
+      "nested_training_cv": {
+        "accuracy": 0.7920792079207921,
+        "correct": 240,
+        "rows": 303,
+        "mean_fold_roc_auc": 0.872969493475198,
+        "label": "Pooled accuracy from nested held-out development folds; mean fold AUC, not pooled AUC",
+        "run_keys": [
+          "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:uci_heart:nested_assessment:outer0:logistic_reference:fold0",
+          "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:uci_heart:nested_assessment:outer1:logistic_reference:fold1",
+          "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:uci_heart:nested_assessment:outer2:logistic_reference:fold2"
+        ]
+      },
+      "final_configurations": [
+        {
+          "run_key": "HEART_EXTENSION_FINAL:uci_heart:d562cc7b380716e8052dd97a6bd76595b61c7c9a91ff6655e90e6f57652991af:assessment_v1",
+          "search_key": "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7",
+          "track": "uci_heart",
+          "phase": "final",
+          "scope": "frozen_configuration",
+          "candidate": "logistic_reference",
+          "fold": "0",
+          "status": "ok",
+          "error": "",
+          "config_sha256": "a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7",
+          "code_sha256": "0083bb2cce03e9516f9f8ce058aace4858eb6816b73964c9d3ca7a12bc55be4c",
+          "selection_metric": "accuracy",
+          "selection_cv_mean": "0.7920792079207922",
+          "selection_run_keys": "[\"HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:uci_heart:training_cv:full_development:logistic_reference:fold0\", \"HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:uci_heart:training_cv:full_development:logistic_reference:fold1\", \"HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7:uci_heart:training_cv:full_development:logistic_reference:fold2\"]",
+          "fit_seconds": "0.12198684900022272",
+          "timeout_seconds": "600",
+          "train_rows": "303",
+          "test_rows": "294",
+          "correct": "238",
+          "accuracy": "0.8095238095238095",
+          "roc_auc": "0.8771075873143316",
+          "precision": "0.7192982456140351",
+          "recall": "0.7735849056603774",
+          "f1": "0.7454545454545455",
+          "pr_auc": "0.8338227556464075",
+          "threshold": "0.5",
+          "sampling_audit": "[]",
+          "artifact": "models/heart_extensions/2f3802797bcf44fad5131af85fb8230bdaeb0fce79663af3496284ffb3f18a57.joblib",
+          "artifact_sha256": "aeeed18846546d254e115edfd39ca7629f45c82c9e7ce6bf75a35f17b6d771ce",
+          "predictions": "results/heart_extension_predictions/2f3802797bcf44fad5131af85fb8230bdaeb0fce79663af3496284ffb3f18a57.csv",
+          "predictions_sha256": "7c5e914139ea44fe0b65ec304a61b6954c2c917c61861cc3db22fbfbe46c3848",
+          "evaluation_label": "Once-only UCI Hungary external assessment; different predictors and outcome from cardio app",
+          "timestamp": "2026-12-10T14:54:48+05:30"
+        },
+        {
+          "run_key": "HEART_EXTENSION_FINAL:uci_heart:80d66473e0ec14340d51edc9562008bf34a25f58c3a6b6a6109383af48330ee0:assessment_v1",
+          "search_key": "HEART_EXTENSION:heart_extension_v1:a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7",
+          "track": "uci_heart",
+          "phase": "final",
+          "scope": "frozen_configuration",
+          "candidate": "paper_lda",
+          "fold": "0",
+          "status": "ok",
+          "error": "",
+          "config_sha256": "a0889a88427e3f3ea88f6206db8c28db5aa6f5a195f2227a4b45ee6b78103db7",
+          "code_sha256": "0083bb2cce03e9516f9f8ce058aace4858eb6816b73964c9d3ca7a12bc55be4c",
+          "selection_metric": "accuracy",
+          "selection_cv_mean": "",
+          "selection_run_keys": "",
+          "fit_seconds": "0.5391635330001918",
+          "timeout_seconds": "1800",
+          "train_rows": "303",
+          "test_rows": "294",
+          "correct": "229",
+          "accuracy": "0.7789115646258503",
+          "roc_auc": "0.8443898032918505",
+          "precision": "0.6589147286821705",
+          "recall": "0.8018867924528302",
+          "f1": "0.723404255319149",
+          "pr_auc": "0.7754588822681102",
+          "threshold": "0.5",
+          "sampling_audit": "[{\"class_counts_after\": [109, 109], \"class_counts_before\": [109, 93], \"provenance\": \"re-implementation, not reference code\"}, {\"class_counts_after\": [110, 110], \"class_counts_before\": [110, 92], \"provenance\": \"re-implementation, not reference code\"}, {\"class_counts_after\": [109, 109], \"class_counts_before\": [109, 93], \"provenance\": \"re-implementation, not reference code\"}, {\"class_counts_after\": [164, 164], \"class_counts_before\": [164, 139], \"provenance\": \"re-implementation, not reference code\"}]",
+          "artifact": "models/heart_extensions/7313e9b676695f5991639ea43e7c7b5dce24ca0e61e2984780142c3697f892f6.joblib",
+          "artifact_sha256": "ab0ff563c061cf73917c75e83dae20abafff7eafb8bf4048fc0ecb6cd49025f1",
+          "predictions": "results/heart_extension_predictions/7313e9b676695f5991639ea43e7c7b5dce24ca0e61e2984780142c3697f892f6.csv",
+          "predictions_sha256": "98a2e215185d6cc456f768f0927983108c8b2a7b49bec49cdf35e7bb7ed07fc5",
+          "evaluation_label": "Once-only UCI Hungary external assessment; different predictors and outcome from cardio app",
+          "timestamp": "2026-12-10T14:54:48+05:30"
+        }
+      ]
+    }
+  },
+  "paper_table12_snapshot": "unverified; exact author dataset/code not located",
+  "accuracy_target_used": false,
+  "original_cardio_test_rescored": false,
+  "resume_verification": "All 212 experiment files unchanged after a completed-run resume; no new markers, predictions or fits"
+}

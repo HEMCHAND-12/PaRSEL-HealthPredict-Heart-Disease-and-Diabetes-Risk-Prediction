@@ -1,0 +1,14 @@
+{
+  "checked": "2026-12-09T15:11:33+05:30",
+  "config": "completion_v3_20261209",
+  "state": "all required cells terminal",
+  "job": null,
+  "coverage": {
+    "done": 357,
+    "pending": 0,
+    "blocked": 0
+  },
+  "scope": "Original J1-J9 required queue; historical exhaustive protocol audit remains optional",
+  "memory_limit_mb": 2048,
+  "sampling_adapter": "Labelled bounded MWMOTE; original interrupted markers retained"
+}
